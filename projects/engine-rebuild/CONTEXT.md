@@ -20,13 +20,14 @@ Owner: Seed · Thread: "Rebuild the engine on files and folders" · Ready steps:
 - [decision] Master copy in a private GitHub repo with full history; public site gets only safe parts (said, as of 2026-12-18)
 - [decision] Expert packs mainly from real public sources; books private, short quotes; deep scraping matters (said, as of 2026-12-18)
 - [decision] Expert closeness = advice and views only, not voice (said, as of 2026-12-18)
+- [decision] Every expert passes the hidden-newest-20% test (beat the name-only AI) before any council seat (said, as of 2026-12-18)
+- [fact] Repo github.com/AeonChiron/protocol-engine exists and was pushed, but is PUBLIC; Seed to switch it to private (observed, as of 2026-12-18)
 - [preference] Questions to Seed: yes/no, one at a time, adaptive, each with Claude's one-line recommendation (said, as of 2026-12-18)
 - [preference] First principles; borrow the best existing systems, keep each one's core, combine into the simplest version (said, as of 2026-12-18)
 - [fact] Expert libraries: only one small pack exists (Naval, ~4 KB); app has 27 paraphrased members, no saved sources, no tests (observed, as of 2026-12-18)
 - [fact] Source material to migrate: `../../../engine-icm-rebuild/grand-protocol-v1.1-export.md` (doc, ~30k tokens) and `../../../grand-protocol-runtime/protocol-engine/` (skill) (observed, as of 2026-12-18)
 
 ## Open
-- Q8: every expert passes the hidden-newest-20% test before a seat? (recommended yes)
 - Merge /resolve into the method? ([proposal](../../_meta/proposals.md))
 
 ## History
