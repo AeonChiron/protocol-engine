@@ -26,3 +26,11 @@ Seed asked for every step A to Z. Made with the method: `questions/project-break
 
 ## [2026-12-18] decision | Q10; auto-apply improvements; leader seat
 Q10 yes, plus all essential councils. Improvements found by tests or reviews now apply at once (rule in `_shared/memory.md`); only Seed's decisions, goals and councils wait for Seed. New question `questions/engine-leadership/` (framed). Review: B01 done; D01 (scraping kit) no longer waits for the plan; added D00a-c for the leader and engine seats.
+
+## [2026-12-18] failure | Study tables were written from memory and summaries, not the saved sources
+What went wrong: `questions/*/03_study.md` had 0 quotes from saved sources; the "50 similar + 50 recent" retrieval rule was credited to InterviewSim but is not in the paper; Letta was given a job with no saved source.
+Cause: method step 3 asked for evidence, but no check could fail on a claim written from memory (quotes.py passed with 0 quotes).
+Fixed: step 3 quotes every cell from `sources/raw/`; `_tools/check_study.py` fails any row without a checked quote; a SUMMARY system cannot own a job. AGENTS.md rule 6: fix the cause, add the check.
+
+## [2026-12-18] change | ICM audit against the real skill files; memory study redone from sources
+27 quotes checked, pass. From the sources: session start re-runs central done checks (Anthropic coding prompt); Letta dropped, ICM always-load layer owns the profile; Basic Memory line format and claude-mem rule approval confirmed. Expert packs are now ICM bundles-from-sources (`_shared/expert-packs.md`). Method step 2: reuse existing data and tools first.
