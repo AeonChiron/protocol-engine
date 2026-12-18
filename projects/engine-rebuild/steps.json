@@ -53,7 +53,7 @@
    "id": "s6",
    "title": "Private GitHub repo + first snapshot",
    "depends_on": [
-    "s5"
+    "s1"
    ],
    "defer_until": null,
    "done": true,

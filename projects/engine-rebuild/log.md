@@ -14,3 +14,6 @@ links.py 0 broken; check_steps.py pass, and it rejects a changed title and a ste
 
 ## [2026-12-18] decision | Q8 yes; repo pushed
 Every expert passes the pack test before a seat. Pushed to github.com/AeonChiron/protocol-engine; it was created public, settings changes are refused from here, Seed switches it to private.
+
+## [2026-12-18] change | Review: s6 no longer waits on s5
+check_steps.py caught s6 marked done before s5. The push never needed the cold walk; dependency corrected in a review.
