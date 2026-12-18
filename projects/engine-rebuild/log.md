@@ -8,3 +8,6 @@ Made with the method: `../../questions/memory-system/`, `../../questions/expert-
 
 ## [2026-12-18] session | Engine folder started
 Steps s1-s4 done. Next: s5 checks.
+
+## [2026-12-18] session | Checks run, first snapshot
+links.py 0 broken; check_steps.py pass, and it rejects a changed title and a step done before its dependency (tested). A session loads about 2k tokens (map + record + memory rules) vs ~30k for the old doc. Walk done by the builder, not yet by a fresh AI (s5 stays open). Local git snapshot made; GitHub repo creation refused for this session (403): Seed creates an empty private repo `protocol-engine`, then it gets pushed (s6).
