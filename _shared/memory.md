@@ -14,7 +14,7 @@ Built with the method: [questions/memory-system](../questions/memory-system/CONT
 A record's `CONTEXT.md` holds a status line in frontmatter and a profile of at most about 40 lines. Each profile line is one labelled fact:
 `- [type] fact (source, as of YYYY-MM-DD)`
 - type: goal, time, bottleneck, preference, decision, constraint, fact
-- source: said (the person's own words, quoted where it matters), observed, assumed
+- source: a label from [schema](../_meta/schema.md), written lowercase: said, observed, assumed
 - A fact that changes is never edited in place: mark the old line `superseded YYYY-MM-DD` and move it to `## History` at the bottom; write the new line.
 
 ## Steps
@@ -35,10 +35,11 @@ A record's `CONTEXT.md` holds a status line in frontmatter and a profile of at m
 2. Update the profile (supersede, never overwrite).
 3. Flip `done` on finished steps; run `python -I _tools/check_steps.py <record>`.
 4. Append one diary entry.
-5. Snapshot: commit the folder (git), message = the diary title.
+5. Regenerate indexes: `python -I _tools/index.py questions projects`.
+6. Snapshot: commit and push (git), message = the diary title. On the shared project mount add `-c safe.directory=*`.
 
-## Trust order when files disagree
-Raw source > quote > card. Now-file and steps > diary. Approved rules > proposals. Newer dated fact > older, unless marked uncertain.
+## When files disagree
+Use the trust order in [schema](../_meta/schema.md).
 
 ## Private
 `personal/` and `clients/` never leave the private repo. Text between `<private>` and `</private>` is never copied into a diary or an export.

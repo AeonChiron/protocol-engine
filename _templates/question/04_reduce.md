@@ -1,3 +1,3 @@
-# 04_core
+# 04_reduce
 
 {see method/CONTEXT.md step}

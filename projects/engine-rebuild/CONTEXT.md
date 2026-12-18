@@ -7,7 +7,7 @@ updated: 2026-12-18
 
 # Engine rebuild
 
-Owner: Seed · Thread: "Rebuild the engine on files and folders" · Ready steps: `python -I _tools/next.py projects/engine-rebuild` · Rules: [memory](../../_shared/memory.md)
+Owner: Seed · Questions asked: [questions.md](questions.md) · Thread: "Rebuild the engine on files and folders" · Ready steps: `python -I _tools/next.py projects/engine-rebuild` · Rules: [memory](../../_shared/memory.md)
 
 ## Profile
 - [goal] One engine that answers "what's the best way to do X?", equally good for anyone; Seed's use is one variation (said, as of 2026-12-18)
@@ -25,7 +25,9 @@ Owner: Seed · Thread: "Rebuild the engine on files and folders" · Ready steps:
 - [preference] Questions to Seed: yes/no, one at a time, adaptive, each with Claude's one-line recommendation (said, as of 2026-12-18)
 - [preference] First principles; borrow the best existing systems, keep each one's core, combine into the simplest version (said, as of 2026-12-18)
 - [fact] Expert libraries: only one small pack exists (Naval, ~4 KB); app has 27 paraphrased members, no saved sources, no tests (observed, as of 2026-12-18)
-- [fact] Source material to migrate: `../../../engine-icm-rebuild/grand-protocol-v1.1-export.md` (doc, ~30k tokens) and `../../../grand-protocol-runtime/protocol-engine/` (skill) (observed, as of 2026-12-18)
+- [fact] Source material to migrate (project files, outside this repo): the old skill (path in AGENTS.md, client route) and the doc export `engine-icm-rebuild/grand-protocol-v1.1-export.md`, ~30k tokens (observed, as of 2026-12-18)
+- [fact] Only existing expert pack: `expert-library/naval-ravikant/` in the project files; Naval failed the hiring rating (observed, as of 2026-12-18)
+- [decision] Tests that need independence (cold walk, judging packs) use a separate fresh AI (said, as of 2026-12-18)
 
 ## Open
 - Merge /resolve into the method? ([proposal](../../_meta/proposals.md))

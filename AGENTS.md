@@ -11,20 +11,20 @@ One question drives everything here: **what is the best way to do this?** The en
 | `questions/` | one record per question answered with the method (status line in each) |
 | `projects/` | one record per piece of ongoing work: status, ready steps, diary |
 | `_shared/` | rules every run follows: memory, expert packs |
-| `_meta/` | schema (file types, trust order) and proposed rule changes |
+| `_meta/` | schema (file types, labels, trust order) and proposed rule changes |
+| `library/`, `clients/`, `personal/` | expert packs, client records, Seed's private councils (created on first use) |
 | `_templates/` | blank starters: new work is a copy, never a blank page |
 | `_tools/` | scripts: links, indexes, quotes, ready steps, step checks |
-
-Not migrated yet: the client-facing engine steps (interview to calendar). Until they are, the working copy is `grand-protocol-runtime/protocol-engine/SKILL.md` in the project files (outside this repo). Do not edit the old copies; new rules go here.
 
 ## Route by what just happened
 
 | If | Go to | Stop at |
 |---|---|---|
-| asked "what's the best way to X" (method, tool, design) | [method/CONTEXT.md](method/CONTEXT.md), then copy `_templates/question/` into `questions/<slug>/` | the step's check |
+| a person brings their own goal (a plan, habit, skill, exam) | client steps are not built here yet (project step s10); use `grand-protocol-runtime/protocol-engine/SKILL.md` in the project files, outside this repo, and do not edit it | |
+| asked "what's the best way to X" about a method, tool or design | [method/CONTEXT.md](method/CONTEXT.md), then copy `_templates/question/` into `questions/<slug>/` | the step's check |
 | which work is open | [projects/_index.md](projects/_index.md) | |
 | continuing ongoing work | that record's `CONTEXT.md` in `projects/`, then `python -I _tools/next.py projects/<slug>` | the next ready step |
-| asked for status | each record's status line; `python -I _tools/index.py questions projects` | report what exists |
+| asked for status | [projects/_index.md](projects/_index.md), [questions/_index.md](questions/_index.md), then each record's status line | report what exists |
 | writing or reading any memory | [_shared/memory.md](_shared/memory.md) | its session-end list |
 | building or testing an expert | [_shared/expert-packs.md](_shared/expert-packs.md) | the pack's test |
 | two files disagree | the trust order in [_meta/schema.md](_meta/schema.md) | |
@@ -35,5 +35,5 @@ Not migrated yet: the client-facing engine steps (interview to calendar). Until 
 1. Read a record's `CONTEXT.md` first and update it last.
 2. Load only what the current step names.
 3. Nothing moves on until its check passes.
-4. Every claim traces to a source (said by a person, observed, or a saved source), or is labelled APPLICATION or OPEN.
+4. Every claim carries a label from [_meta/schema.md](_meta/schema.md).
 5. One home per fact; link, never copy.

@@ -40,14 +40,14 @@
   },
   {
    "id": "s5",
-   "title": "Link check, step check, cold walk test",
+   "title": "Link check, step check, cold walk test by a fresh AI",
    "depends_on": [
     "s3",
     "s4"
    ],
    "defer_until": null,
-   "done": false,
-   "done_on": null
+   "done": true,
+   "done_on": "2026-12-18"
   },
   {
    "id": "s6",
@@ -134,6 +134,26 @@
     "s10"
    ],
    "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "s15",
+   "title": "Seed switches the GitHub repo to private (refused from the session)",
+   "depends_on": [
+    "s6"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "s16",
+   "title": "Memory test 3: two weeks of use, zero facts re-asked of Seed",
+   "depends_on": [
+    "s5"
+   ],
+   "defer_until": "2027-01-01",
    "done": false,
    "done_on": null
   }

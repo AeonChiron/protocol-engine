@@ -17,3 +17,6 @@ Every expert passes the pack test before a seat. Pushed to github.com/AeonChiron
 
 ## [2026-12-18] change | Review: s6 no longer waits on s5
 check_steps.py caught s6 marked done before s5. The push never needed the cold walk; dependency corrected in a review.
+
+## [2026-12-18] change | Cold walk by a fresh AI, fixes, review
+A fresh AI opened 18 files and found 10 problems: the status route ran a script that writes files, the "used" statuses overclaimed, there was no route for a person's own goal, facts were stored twice (trust order, labels, method table), some folders were missing from the map, the questions list was missing, and git on the mount needed safe.directory. All fixed in structure. Review: added s15 (repo private) and s16 (two-week memory test); s5 done. Q9 yes.
