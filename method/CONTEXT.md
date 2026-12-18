@@ -25,7 +25,7 @@ Write each step's output to the record's numbered file. Stop at each step's chec
    Check: every requirement has exactly one owner, every clash has a rule, nothing is left that no requirement needs. For engine-level questions, Seed approves.
 6. **Test** (`06_test.md`). How the hybrid is checked against hidden truth or the plain baseline, the pass bar, and a premortem (it failed in three months: why?).
    Check: the test is written with a pass bar, and either run (result saved) or scheduled as a step in a project.
-7. **Use and learn**. Put the result where it is used (a rule in `_shared/`, a step contract, a template), link it from the record, add a diary entry in the project that asked, and add lessons to `_meta/proposals.md`.
+7. **Use and learn**. Put the result where it is used (a rule in `_shared/`, a step contract, a template), link it from the record, add a diary entry in the project that asked. Apply improvements at once; only lessons that touch Seed's decisions, goals or councils go to `_meta/proposals.md`.
    Check: the record's frontmatter has `used: <path>`, and `status: used` only once step 6's test has passed; until then `status: testing`.
 
 ## Outputs

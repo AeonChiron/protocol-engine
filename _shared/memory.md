@@ -4,11 +4,11 @@ Built with the method: [questions/memory-system](../questions/memory-system/CONT
 
 | Kind | Home | Written | Read | Check |
 |---|---|---|---|---|
-| Rules (how the engine works) | `method/`, `_shared/`, step contracts | only when Seed approves a proposal | the contract names it | `_tools/links.py`; tests |
+| Rules (how the engine works) | `method/`, `_shared/`, step contracts | at once, when a test or review finds an improvement (logged as `change`, undoable in git); Seed's own decisions, goals, council membership and locked councils change only with Seed | the contract names it | `_tools/links.py`; tests |
 | Expert knowledge | `library/<expert>/` | on ingest of a new source | card first; pulled Q&A only when needed | `_tools/quotes.py`; pack test ([expert-packs](expert-packs.md)) |
 | Now (a client or project) | `<record>/CONTEXT.md` + `steps.json` | at the end of each session | first, every session | `_tools/check_steps.py` |
 | History | `<record>/log.md` | appended at session end | only when asked what happened | append-only |
-| Learning | `_meta/proposals.md` | whenever a lesson appears | at review | Seed approves or rejects |
+| Learning | `_meta/proposals.md` | when a lesson touches Seed's decisions, goals or councils | at review | Seed approves or rejects |
 
 ## The "now" file
 A record's `CONTEXT.md` holds a status line in frontmatter and a profile of at most about 40 lines. Each profile line is one labelled fact:

@@ -13,6 +13,7 @@ One at a time, adaptive, each with Claude's one-line recommendation. Decisions t
 | 7 | Packs mainly from free public sources, books private? | Yes; deep scraping matters | 2026-12-18 |
 | 8 | Every expert passes the hidden-20% test before a seat? | Yes | 2026-12-18 |
 | 9 | Fresh separate AI for independent tests? | Yes | 2026-12-18 |
+| 10 | Interview council's packs first? | Yes, and all essential councils; foundational builders and a leader seat first | 2026-12-18 |
 
 ## Still to ask (changes as answers come in)
 - Which council's packs to build first

@@ -116,8 +116,8 @@
     "A05"
    ],
    "defer_until": null,
-   "done": false,
-   "done_on": null
+   "done": true,
+   "done_on": "2026-12-18"
   },
   {
    "id": "B02",
@@ -384,10 +384,41 @@
    "done_on": null
   },
   {
+   "id": "D00a",
+   "title": "Leader + engine seats: H0 systems first, H1 longlist with dated sources (questions/engine-leadership step 2)",
+   "depends_on": [
+    "B01"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "D00b",
+   "title": "Gates and scores (H2-H3) for engine seats and leader; Seed approves finalists",
+   "depends_on": [
+    "D00a"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "D00c",
+   "title": "Packs + backtest for engine finalists and current engine council (Rumelt, Deming, Klein, Shankar, Huyen, Tetlock)",
+   "depends_on": [
+    "D00b",
+    "D04"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
    "id": "D01",
    "title": "Scraping kit on Seed's PC: Lasso + transcription, tested on one talk",
    "depends_on": [
-    "B10"
+    "A05"
    ],
    "defer_until": null,
    "done": false,

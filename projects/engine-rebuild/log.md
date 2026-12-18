@@ -23,3 +23,6 @@ A fresh AI opened 18 files and found 10 problems: the status route ran a script 
 
 ## [2026-12-18] change | Review: full breakdown, 75 steps A01-H04
 Seed asked for every step A to Z. Made with the method: `questions/project-breakdown/` (WBS + GTD + MAKER + AlphaEvolve + Beads), rule `_shared/breakdown.md`. Old ids s1-s16 renumbered (s1-s6 -> A01-A06 done; s15 -> A07; s16 -> A11).
+
+## [2026-12-18] decision | Q10; auto-apply improvements; leader seat
+Q10 yes, plus all essential councils. Improvements found by tests or reviews now apply at once (rule in `_shared/memory.md`); only Seed's decisions, goals and councils wait for Seed. New question `questions/engine-leadership/` (framed). Review: B01 done; D01 (scraping kit) no longer waits for the plan; added D00a-c for the leader and engine seats.
