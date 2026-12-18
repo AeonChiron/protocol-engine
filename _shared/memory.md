@@ -1,0 +1,44 @@
+# Memory - where everything is remembered, and how
+
+Built with the method: [questions/memory-system](../questions/memory-system/CONTEXT.md). Every kind of memory has one home, one moment it is written, one way it is read, and one check.
+
+| Kind | Home | Written | Read | Check |
+|---|---|---|---|---|
+| Rules (how the engine works) | `method/`, `_shared/`, step contracts | only when Seed approves a proposal | the contract names it | `_tools/links.py`; tests |
+| Expert knowledge | `library/<expert>/` | on ingest of a new source | card first; pulled Q&A only when needed | `_tools/quotes.py`; pack test ([expert-packs](expert-packs.md)) |
+| Now (a client or project) | `<record>/CONTEXT.md` + `steps.json` | at the end of each session | first, every session | `_tools/check_steps.py` |
+| History | `<record>/log.md` | appended at session end | only when asked what happened | append-only |
+| Learning | `_meta/proposals.md` | whenever a lesson appears | at review | Seed approves or rejects |
+
+## The "now" file
+A record's `CONTEXT.md` holds a status line in frontmatter and a profile of at most about 40 lines. Each profile line is one labelled fact:
+`- [type] fact (source, as of YYYY-MM-DD)`
+- type: goal, time, bottleneck, preference, decision, constraint, fact
+- source: said (the person's own words, quoted where it matters), observed, assumed
+- A fact that changes is never edited in place: mark the old line `superseded YYYY-MM-DD` and move it to `## History` at the bottom; write the new line.
+
+## Steps
+`steps.json` lists the work. Each step: `id`, `title`, `depends_on`, `defer_until`, `done`, `done_on`. In a session, only `done` and `done_on` may change. Steps are added, removed or reordered only at a review. `python -I _tools/next.py <record>` shows what is ready: not done, every dependency done, not deferred past today. The person sees only the ready steps.
+
+## The diary
+`log.md`, append-only. One entry per event: `## [YYYY-MM-DD] type | title`, then at most 3 lines that point to files instead of repeating them. Types: session, decision, setback, win, change. Never used to make a decision; decisions come from the now-file and steps. Past a month, old entries may be summarised into one line each; the originals go to `_archive/`, never deleted.
+
+## Session start
+1. The harness loads `AGENTS.md` (the map).
+2. Read the record's `CONTEXT.md`.
+3. Run `python -I _tools/next.py <record>`.
+4. Open only the contract for the ready step.
+5. Need the past? Diary headings first (`grep "^## \[" log.md`), then one entry, then the file it points to.
+
+## Session end
+1. Write the step's output file.
+2. Update the profile (supersede, never overwrite).
+3. Flip `done` on finished steps; run `python -I _tools/check_steps.py <record>`.
+4. Append one diary entry.
+5. Snapshot: commit the folder (git), message = the diary title.
+
+## Trust order when files disagree
+Raw source > quote > card. Now-file and steps > diary. Approved rules > proposals. Newer dated fact > older, unless marked uncertain.
+
+## Private
+`personal/` and `clients/` never leave the private repo. Text between `<private>` and `</private>` is never copied into a diary or an export.

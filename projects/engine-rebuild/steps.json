@@ -1,0 +1,18 @@
+{
+  "steps": [
+    {"id": "s1", "title": "Set up engine folder: map, schema, memory and expert rules, templates, tools", "depends_on": [], "defer_until": null, "done": true, "done_on": "2026-12-18"},
+    {"id": "s2", "title": "Write the best-way method", "depends_on": ["s1"], "defer_until": null, "done": true, "done_on": "2026-12-18"},
+    {"id": "s3", "title": "Record the memory-system question", "depends_on": ["s2"], "defer_until": null, "done": true, "done_on": "2026-12-18"},
+    {"id": "s4", "title": "Record the expert-imitation question", "depends_on": ["s2"], "defer_until": null, "done": true, "done_on": "2026-12-18"},
+    {"id": "s5", "title": "Link check, step check, cold walk test", "depends_on": ["s3", "s4"], "defer_until": null, "done": false, "done_on": null},
+    {"id": "s6", "title": "Private GitHub repo + first snapshot", "depends_on": ["s5"], "defer_until": null, "done": false, "done_on": null},
+    {"id": "s7", "title": "Finish the yes/no questions with Seed", "depends_on": [], "defer_until": null, "done": false, "done_on": null},
+    {"id": "s8", "title": "Write the full self-audited plan in plain words", "depends_on": ["s7"], "defer_until": null, "done": false, "done_on": null},
+    {"id": "s9", "title": "Seed approves the plan", "depends_on": ["s8"], "defer_until": null, "done": false, "done_on": null},
+    {"id": "s10", "title": "Migrate the client steps (interview to calendar) into stages/, with a coverage ledger of every old rule", "depends_on": ["s9"], "defer_until": null, "done": false, "done_on": null},
+    {"id": "s11", "title": "Build and test the first expert packs on Seed's computer", "depends_on": ["s9"], "defer_until": null, "done": false, "done_on": null},
+    {"id": "s12", "title": "Test old vs new engine on the same cases", "depends_on": ["s10"], "defer_until": null, "done": false, "done_on": null},
+    {"id": "s13", "title": "Pilot: resume the business-direction case on the new engine", "depends_on": ["s12"], "defer_until": null, "done": false, "done_on": null},
+    {"id": "s14", "title": "Make the app read the engine folder", "depends_on": ["s10"], "defer_until": null, "done": false, "done_on": null}
+  ]
+}

@@ -1,0 +1,32 @@
+---
+type: project
+status: active
+description: Rebuild the whole protocol engine on ICM files and folders, using the method on itself
+updated: 2026-12-18
+---
+
+# Engine rebuild
+
+Owner: Seed · Thread: "Rebuild the engine on files and folders" · Ready steps: `python -I _tools/next.py projects/engine-rebuild` · Rules: [memory](../../_shared/memory.md)
+
+## Profile
+- [goal] One engine that answers "what's the best way to do X?", equally good for anyone; Seed's use is one variation (said, as of 2026-12-18)
+- [goal] Simpler and better: "the lack of complexity is the most intelligent part"; never fails, never overlooks (said, as of 2026-12-18)
+- [decision] The folder is the engine's single source; the Grand Protocol doc, skill zips and app become copies made from it (said, as of 2026-12-18)
+- [decision] Old files stay; start using the new system now for what matters (said, as of 2026-12-18)
+- [decision] Folders are backend; the client sees only the animated guide figure and their schedule (said, as of 2026-12-18)
+- [decision] Engine folder hosted as free static files; the app is the harness with a read-file tool; client data stays on their device with a download button; accounts later (said, as of 2026-12-18)
+- [decision] Users bring their own AI API key (said, as of 2026-12-18)
+- [decision] Master copy in a private GitHub repo with full history; public site gets only safe parts (said, as of 2026-12-18)
+- [decision] Expert packs mainly from real public sources; books private, short quotes; deep scraping matters (said, as of 2026-12-18)
+- [decision] Expert closeness = advice and views only, not voice (said, as of 2026-12-18)
+- [preference] Questions to Seed: yes/no, one at a time, adaptive, each with Claude's one-line recommendation (said, as of 2026-12-18)
+- [preference] First principles; borrow the best existing systems, keep each one's core, combine into the simplest version (said, as of 2026-12-18)
+- [fact] Expert libraries: only one small pack exists (Naval, ~4 KB); app has 27 paraphrased members, no saved sources, no tests (observed, as of 2026-12-18)
+- [fact] Source material to migrate: `../../../engine-icm-rebuild/grand-protocol-v1.1-export.md` (doc, ~30k tokens) and `../../../grand-protocol-runtime/protocol-engine/` (skill) (observed, as of 2026-12-18)
+
+## Open
+- Q8: every expert passes the hidden-newest-20% test before a seat? (recommended yes)
+- Merge /resolve into the method? ([proposal](../../_meta/proposals.md))
+
+## History
