@@ -1,7 +1,7 @@
 {
  "steps": [
   {
-   "id": "s1",
+   "id": "A01",
    "title": "Set up engine folder: map, schema, memory and expert rules, templates, tools",
    "depends_on": [],
    "defer_until": null,
@@ -9,151 +9,765 @@
    "done_on": "2026-12-18"
   },
   {
-   "id": "s2",
+   "id": "A02",
    "title": "Write the best-way method",
    "depends_on": [
-    "s1"
+    "A01"
    ],
    "defer_until": null,
    "done": true,
    "done_on": "2026-12-18"
   },
   {
-   "id": "s3",
+   "id": "A03",
    "title": "Record the memory-system question",
    "depends_on": [
-    "s2"
+    "A02"
    ],
    "defer_until": null,
    "done": true,
    "done_on": "2026-12-18"
   },
   {
-   "id": "s4",
+   "id": "A04",
    "title": "Record the expert-imitation question",
    "depends_on": [
-    "s2"
+    "A02"
    ],
    "defer_until": null,
    "done": true,
    "done_on": "2026-12-18"
   },
   {
-   "id": "s5",
-   "title": "Link check, step check, cold walk test by a fresh AI",
+   "id": "A05",
+   "title": "Link check, step check, cold walk by a fresh AI",
    "depends_on": [
-    "s3",
-    "s4"
+    "A03",
+    "A04"
    ],
    "defer_until": null,
    "done": true,
    "done_on": "2026-12-18"
   },
   {
-   "id": "s6",
-   "title": "Private GitHub repo + first snapshot",
+   "id": "A06",
+   "title": "Push to GitHub repo",
    "depends_on": [
-    "s1"
+    "A01"
    ],
    "defer_until": null,
    "done": true,
    "done_on": "2026-12-18"
   },
   {
-   "id": "s7",
-   "title": "Finish the yes/no questions with Seed",
-   "depends_on": [],
-   "defer_until": null,
-   "done": false,
-   "done_on": null
-  },
-  {
-   "id": "s8",
-   "title": "Write the full self-audited plan in plain words",
+   "id": "A07",
+   "title": "Seed switches the GitHub repo to private",
    "depends_on": [
-    "s7"
+    "A06"
    ],
    "defer_until": null,
    "done": false,
    "done_on": null
   },
   {
-   "id": "s9",
-   "title": "Seed approves the plan",
+   "id": "A08",
+   "title": "export.py: build the public copy without personal/, clients/, sources/raw/; check finds no private path",
    "depends_on": [
-    "s8"
+    "A06"
    ],
    "defer_until": null,
    "done": false,
    "done_on": null
   },
   {
-   "id": "s10",
-   "title": "Migrate the client steps (interview to calendar) into stages/, with a coverage ledger of every old rule",
+   "id": "A09",
+   "title": "audit.py: flag the same fact or clashing lines in two rule files (Beads rules audit); check catches a planted duplicate",
    "depends_on": [
-    "s9"
+    "A05"
    ],
    "defer_until": null,
    "done": false,
    "done_on": null
   },
   {
-   "id": "s11",
-   "title": "Build and test the first expert packs on Seed's computer",
+   "id": "A10",
+   "title": "Token check: each contract plus its inputs under 8k tokens, reported by script",
    "depends_on": [
-    "s9"
+    "A05"
    ],
    "defer_until": null,
    "done": false,
    "done_on": null
   },
   {
-   "id": "s12",
-   "title": "Test old vs new engine on the same cases",
+   "id": "A11",
+   "title": "Memory test: two weeks of use, zero facts re-asked of Seed",
    "depends_on": [
-    "s10"
-   ],
-   "defer_until": null,
-   "done": false,
-   "done_on": null
-  },
-  {
-   "id": "s13",
-   "title": "Pilot: resume the business-direction case on the new engine",
-   "depends_on": [
-    "s12"
-   ],
-   "defer_until": null,
-   "done": false,
-   "done_on": null
-  },
-  {
-   "id": "s14",
-   "title": "Make the app read the engine folder",
-   "depends_on": [
-    "s10"
-   ],
-   "defer_until": null,
-   "done": false,
-   "done_on": null
-  },
-  {
-   "id": "s15",
-   "title": "Seed switches the GitHub repo to private (refused from the session)",
-   "depends_on": [
-    "s6"
-   ],
-   "defer_until": null,
-   "done": false,
-   "done_on": null
-  },
-  {
-   "id": "s16",
-   "title": "Memory test 3: two weeks of use, zero facts re-asked of Seed",
-   "depends_on": [
-    "s5"
+    "A05"
    ],
    "defer_until": "2027-01-01",
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "B01",
+   "title": "Questions: which council's packs first",
+   "depends_on": [
+    "A05"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "B02",
+   "title": "Questions: interview depth and how each client step is checked",
+   "depends_on": [
+    "B01"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "B03",
+   "title": "Questions: how the guide and the council appear to the client",
+   "depends_on": [
+    "B02"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "B04",
+   "title": "Questions: what counts as a successful protocol (outcome measure)",
+   "depends_on": [
+    "B03"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "B05",
+   "title": "Questions: what stays in Seed's personal pack",
+   "depends_on": [
+    "B04"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "B06",
+   "title": "Questions: safety limits (health, crisis, minors)",
+   "depends_on": [
+    "B05"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "B07",
+   "title": "Decide: fold /resolve into the method",
+   "depends_on": [
+    "B06"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "B08",
+   "title": "Write the full plan in plain words, with premortem and coverage",
+   "depends_on": [
+    "B07"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "B09",
+   "title": "A fresh AI critiques the plan; fixes made",
+   "depends_on": [
+    "B08"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "B10",
+   "title": "Seed approves the plan",
+   "depends_on": [
+    "B09"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "C01",
+   "title": "Coverage ledger: script lists every heading and numbered rule of the old doc and skill",
+   "depends_on": [
+    "B10"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "C02",
+   "title": "_shared factory: client voice and guide",
+   "depends_on": [
+    "C01"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "C03",
+   "title": "_shared factory: safety",
+   "depends_on": [
+    "C01"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "C04",
+   "title": "_shared factory: executive-function rules (from why-schedules-fail)",
+   "depends_on": [
+    "C01"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "C05",
+   "title": "_shared factory: labels, evidence, measurement, hiring rubric",
+   "depends_on": [
+    "C01"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "C06",
+   "title": "Stage 01 interview: contract, references (protocol, 3 depths, question bank), output template, check",
+   "depends_on": [
+    "C02",
+    "C03",
+    "C04"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "C07",
+   "title": "Stage 02 roles: contract, references, output, check",
+   "depends_on": [
+    "C06"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "C08",
+   "title": "Stage 03 council: contract (hiring rubric, pack test gate), output, check",
+   "depends_on": [
+    "C05",
+    "C07"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "C09",
+   "title": "Stage 04 options: contract, references, output, check",
+   "depends_on": [
+    "C08"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "C10",
+   "title": "Stage 05 plan: contract, references, output, check",
+   "depends_on": [
+    "C09"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "C11",
+   "title": "Stage 06 calendar: contract, time scales, output (steps.json + calendar), check",
+   "depends_on": [
+    "C10"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "C12",
+   "title": "Stage 07 run: weekly review, setbacks, adapt, check",
+   "depends_on": [
+    "C11"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "C13",
+   "title": "councils/ shelf: one file per council from the current rosters",
+   "depends_on": [
+    "C08"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "C14",
+   "title": "personal/seed/: Seed's locked councils and site councils",
+   "depends_on": [
+    "C13"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "C15",
+   "title": "clients/ record template (profile, steps, diary, step outputs)",
+   "depends_on": [
+    "C12"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "C16",
+   "title": "Ledger complete: every old rule has a new home or a written cut; Seed reviews the cuts",
+   "depends_on": [
+    "C15",
+    "C14"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "C17",
+   "title": "Cold walk of the client route by a fresh AI; fixes",
+   "depends_on": [
+    "C16"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "D01",
+   "title": "Scraping kit on Seed's PC: Lasso + transcription, tested on one talk",
+   "depends_on": [
+    "B10"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "D02",
+   "title": "qa.py: transcript to dated, cited Q&A pairs; check on one transcript",
+   "depends_on": [
+    "D01"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "D03",
+   "title": "pull.py: 50 most similar + 50 most recent pairs for a question (no database)",
+   "depends_on": [
+    "D02"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "D04",
+   "title": "Pack test harness: hold out newest 20%, pack vs name-only, separate judge, score file",
+   "depends_on": [
+    "D03"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "D05",
+   "title": "Pack: William R. Miller (sources, qa, card, test)",
+   "depends_on": [
+    "D04",
+    "B01"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "D06",
+   "title": "Pack: Jon Krosnick",
+   "depends_on": [
+    "D04",
+    "B01"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "D07",
+   "title": "Pack: Steve Portigal",
+   "depends_on": [
+    "D04",
+    "B01"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "D08",
+   "title": "Pass bar set from the first three packs; Seed approves",
+   "depends_on": [
+    "D05",
+    "D06",
+    "D07"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "D09",
+   "title": "Pack: Jacob Andreas",
+   "depends_on": [
+    "D08"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "D10",
+   "title": "Pack: Cathy Pearl",
+   "depends_on": [
+    "D08"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "D11",
+   "title": "Packs: Executive function council (5)",
+   "depends_on": [
+    "D08"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "D12",
+   "title": "Packs: Planning council (5)",
+   "depends_on": [
+    "D08"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "D13",
+   "title": "Library lint: experts' disagreements recorded as rival positions",
+   "depends_on": [
+    "D10",
+    "D11",
+    "D12"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "E01",
+   "title": "Test cases: the 33 cases + the failed cold test written as simulated clients with expected behaviour",
+   "depends_on": [
+    "C17"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "E02",
+   "title": "Run the old skill on the cases (fresh AI); score",
+   "depends_on": [
+    "E01"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "E03",
+   "title": "Run the new engine on the cases (fresh AI); score",
+   "depends_on": [
+    "E01"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "E04",
+   "title": "Compare; fix; re-run only failures until new beats old",
+   "depends_on": [
+    "E02",
+    "E03"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "E05",
+   "title": "Walk test in ChatGPT and Gemini on Seed's PC",
+   "depends_on": [
+    "E04"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "F01",
+   "title": "Move the business-direction case into clients/ from its STATE.md",
+   "depends_on": [
+    "E04"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "F02",
+   "title": "Run Seed's business case through steps 01-06",
+   "depends_on": [
+    "F01",
+    "D10"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "F03",
+   "title": "Two weeks of Seed using the business protocol; diary",
+   "depends_on": [
+    "F02"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "F04",
+   "title": "Seed recruits about 5 testers",
+   "depends_on": [
+    "F02"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "F05",
+   "title": "Testers run the engine; outcomes recorded",
+   "depends_on": [
+    "F04",
+    "G09"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "F06",
+   "title": "Lessons to proposals; Seed approves; rules updated",
+   "depends_on": [
+    "F03",
+    "F05"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "G01",
+   "title": "Question record: app architecture (harness, read-file tool, own key, device storage)",
+   "depends_on": [
+    "B10"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "G02",
+   "title": "Public engine copy on GitHub Pages via export.py",
+   "depends_on": [
+    "A08",
+    "C17"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "G03",
+   "title": "App: inject AGENTS.md and give the AI a read-file tool",
+   "depends_on": [
+    "G01",
+    "G02"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "G04",
+   "title": "App: client record in browser storage, download and upload",
+   "depends_on": [
+    "G03"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "G05",
+   "title": "App: ready-steps and calendar view from steps.json",
+   "depends_on": [
+    "G04"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "G06",
+   "title": "App: guide figure and conversation (Tolan feel)",
+   "depends_on": [
+    "G05"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "G07",
+   "title": "App: council shown behind \"Why this?\"",
+   "depends_on": [
+    "G06"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "G08",
+   "title": "App: own-key screen",
+   "depends_on": [
+    "G03"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "G09",
+   "title": "A tester uses the app end to end",
+   "depends_on": [
+    "G07",
+    "G08"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "H01",
+   "title": "Outcome measure in every client record",
+   "depends_on": [
+    "B04",
+    "C15"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "H02",
+   "title": "Scoreboard: which advice worked for whom",
+   "depends_on": [
+    "H01",
+    "F05"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "H03",
+   "title": "Monthly upkeep: rules audit, library lint, diary compaction",
+   "depends_on": [
+    "A09",
+    "D13"
+   ],
+   "defer_until": null,
+   "done": false,
+   "done_on": null
+  },
+  {
+   "id": "H04",
+   "title": "Improvement loop on parts with an automatic score (generate variants, test, keep best; Seed approves)",
+   "depends_on": [
+    "E04",
+    "H02"
+   ],
+   "defer_until": null,
    "done": false,
    "done_on": null
   }

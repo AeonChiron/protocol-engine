@@ -3,3 +3,4 @@
 
 - [What is the best way to imitate a real expert's advice and views?](expert-imitation/CONTEXT.md) - Best way to make a virtual expert give the advice and hold the views the real person would (testing)
 - [What is the best memory system for the engine?](memory-system/CONTEXT.md) - Best way for the engine to remember rules, experts, clients, history and lessons (testing)
+- [What is the best way to break a huge project into small steps?](project-breakdown/CONTEXT.md) - Best way to break a huge project into small, checkable steps that can improve themselves (testing)

@@ -20,3 +20,6 @@ check_steps.py caught s6 marked done before s5. The push never needed the cold w
 
 ## [2026-12-18] change | Cold walk by a fresh AI, fixes, review
 A fresh AI opened 18 files and found 10 problems: the status route ran a script that writes files, the "used" statuses overclaimed, there was no route for a person's own goal, facts were stored twice (trust order, labels, method table), some folders were missing from the map, the questions list was missing, and git on the mount needed safe.directory. All fixed in structure. Review: added s15 (repo private) and s16 (two-week memory test); s5 done. Q9 yes.
+
+## [2026-12-18] change | Review: full breakdown, 75 steps A01-H04
+Seed asked for every step A to Z. Made with the method: `questions/project-breakdown/` (WBS + GTD + MAKER + AlphaEvolve + Beads), rule `_shared/breakdown.md`. Old ids s1-s16 renumbered (s1-s6 -> A01-A06 done; s15 -> A07; s16 -> A11).

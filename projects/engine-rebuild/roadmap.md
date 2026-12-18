@@ -16,4 +16,4 @@ TreeHouse: a person talks to an animated guide. It finds their #1 bottleneck, re
 | G | App: TreeHouse reads the folder, guide figure, calendar, own key, device storage, free hosting | a tester uses it end to end | 25 (prototype exists, built on the old design) |
 | H | Learn: outcome scoreboard, proposals loop | first rule improved from real results | 0 |
 
-Overall: about 15%. Steps for the current phases are in [steps.json](steps.json); run `python -I _tools/next.py projects/engine-rebuild` for what is ready now.
+Overall: about 15%. All 75 steps (A01-H04, broken down by [breakdown rules](../../_shared/breakdown.md)) are in [steps.json](steps.json); run `python -I _tools/next.py projects/engine-rebuild` for what is ready now.
