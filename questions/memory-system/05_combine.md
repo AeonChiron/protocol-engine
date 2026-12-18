@@ -4,9 +4,9 @@ The hybrid is written as the rule file [_shared/memory.md](../../_shared/memory.
 
 | Kind | Owner | Borrowed pieces |
 |---|---|---|
-| Rules | ICM | approve/reject proposals (claude-mem); contradiction scan before release (Beads rules audit); end-to-end tests (Anthropic) |
-| Expert knowledge | ICM bundle-from-sources | Karpathy wiki (immutable raw, index, log, lint, file back); Letta core block = card |
-| Now | Anthropic harness | Beads ready/defer; Letta small profile; Basic Memory labelled lines; Graphiti dates + supersede |
+| Rules | ICM | approve/reject proposals (claude-mem); contradiction scan before release (Beads rules audit); end-to-end tests (Anthropic), re-run at every session start |
+| Expert knowledge | ICM bundle-from-sources | Karpathy wiki (immutable raw, index, log, lint, file back); ICM always-load layer = card (Letta dropped: its design is not in any saved source) |
+| Now | Anthropic harness | Beads ready/defer; ICM always-load layer = the profile; Basic Memory labelled lines; Graphiti dates + supersede |
 | History | Karpathy log | claude-mem session summary; Beads compaction (originals archived) |
 | Learning | Karpathy file-back | claude-mem suggested rules, Seed approves |
 

@@ -15,10 +15,10 @@ Write each step's output to the record's numbered file. Stop at each step's chec
 
 1. **Frame** (`01_frame.md`). One line: the question, for whom. Then what "best" must do, from first principles, as requirements R1..Rn, each one testable. No method named yet.
    Check: every requirement can fail a test.
-2. **Find** (`02_find.md`). The strongest systems for those requirements: newest research first (search the current year), proven practice, and independent engineers' tools. Always include the plainest option as a baseline. Download the real source (code, docs, paper) and save it under `sources/raw/` with URL and date; a page you only saw as a summary is marked SUMMARY.
-   Check: at least 4 systems, each with a saved source or a SUMMARY mark, at least one dated this year or last.
-3. **Study** (`03_study.md`). One row per system: core mechanism (one line) · the job it does best · where it fails, including its own stated limits · evidence strength (measured, practitioner report, or claim).
-   Check: no empty cell; every limit cites its source.
+2. **Find** (`02_find.md`). The strongest systems for those requirements: newest research first (search the current year), proven practice, and independent engineers' tools. Always include the plainest option as a baseline. Reuse first: look for an existing dataset, database or tool that already holds the answer, and use its own established way of searching it, before building anything. Download the real source (code, docs, paper) and save it under `sources/raw/` with URL and date, with timestamps or `Page N` lines kept; a page you only saw as a summary is marked SUMMARY.
+   Check: at least 4 systems, each with a saved source or a SUMMARY mark, at least one dated this year or last; existing data or tools searched and named.
+3. **Study** (`03_study.md`). One row per system: core mechanism (one line) · the job it does best · where it fails, including its own stated limits · evidence strength (measured, practitioner report, or claim). Write it from the saved source, never from memory: every mechanism, number and limit carries a verbatim quote cited `"..." (key position)`, key = the file name in `sources/raw/`. A SUMMARY system may be listed but cannot own a job in step 5 until its source is saved and quoted.
+   Check: run `python -I _tools/quotes.py questions/<slug>`; it must pass, and no cell is empty.
 4. **Reduce** (`04_reduce.md`). The one principle underneath all of them, in one sentence. Then which requirement each system serves best.
    Check: the principle explains every system's best job; if one does not fit, the principle is wrong.
 5. **Combine** (`05_combine.md`). The hybrid. Each system keeps its core mechanism and gets the one job it does best (one owner per job). List every clash between systems and settle each with a written rule. Borrow the idea, not the software, unless the software is simpler. Cut anything no requirement needs.

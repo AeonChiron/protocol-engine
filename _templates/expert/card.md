@@ -7,20 +7,10 @@ updated: {YYYY-MM-DD}
 
 # {Name}
 
-## Owns
-- {the seat's decisions this person is best placed to make}
+The always-load layer. One line each; every line links to the concept that holds the quotes.
 
-## Method (as steps)
-1. {step} ({key position})
-
-## Positions
-- {position} ({key position}, {YYYY})
-
-## Breaks from consensus
-- {where they disagree with most of their field} ({key position})
-
-## Rejects
-- {what they would advise against} ({key position})
-
-## Changed their mind
-- {YYYY}: {from -> to} ({key position})
+- Owns: {the seat's decisions} -> [concept](concepts/{slug}.md)
+- Method: {their steps, in a line} -> [concept](concepts/{slug}.md)
+- Breaks from consensus: {where} -> [concept](concepts/{slug}.md)
+- Rejects: {what} -> [concept](concepts/{slug}.md)
+- Changed their mind: {YYYY: from -> to} -> [concept](concepts/{slug}.md)

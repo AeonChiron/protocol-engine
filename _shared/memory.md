@@ -21,14 +21,15 @@ A record's `CONTEXT.md` holds a status line in frontmatter and a profile of at m
 `steps.json` lists the work. Each step: `id`, `title`, `depends_on`, `defer_until`, `done`, `done_on`. In a session, only `done` and `done_on` may change. Steps are added, removed or reordered only at a review. `python -I _tools/next.py <record>` shows what is ready: not done, every dependency done, not deferred past today. The person sees only the ready steps.
 
 ## The diary
-`log.md`, append-only. One entry per event: `## [YYYY-MM-DD] type | title`, then at most 3 lines that point to files instead of repeating them. Types: session, decision, setback, win, change. Never used to make a decision; decisions come from the now-file and steps. Past a month, old entries may be summarised into one line each; the originals go to `_archive/`, never deleted.
+`log.md`, append-only. One entry per event: `## [YYYY-MM-DD] type | title`, then at most 3 lines that point to files instead of repeating them. Types: session, decision, setback, win, change, failure. A `failure` entry has three lines: what went wrong; the cause that let it happen (keep asking why until the answer is a rule, template, tool or missing check); what changed so it cannot happen again, and the check that now catches it. Never used to make a decision; decisions come from the now-file and steps. Past a month, old entries may be summarised into one line each; the originals go to `_archive/`, never deleted.
 
 ## Session start
 1. The harness loads `AGENTS.md` (the map).
 2. Read the record's `CONTEXT.md`.
 3. Run `python -I _tools/next.py <record>`.
-4. Open only the contract for the ready step.
-5. Need the past? Diary headings first (`grep "^## \[" log.md`), then one entry, then the file it points to.
+4. Re-run the check of the one or two most central done steps (from the Anthropic harness). If one fails, flip it back to not done and fix it before anything new.
+5. Open only the contract for the ready step.
+6. Need the past? Diary headings first (`grep "^## \[" log.md`), then one entry, then the file it points to.
 
 ## Session end
 1. Write the step's output file.

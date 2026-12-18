@@ -38,3 +38,4 @@ One question drives everything here: **what is the best way to do this?** The en
 3. Nothing moves on until its check passes.
 4. Every claim carries a label from [_meta/schema.md](_meta/schema.md).
 5. One home per fact; link, never copy.
+6. When something fails, fix the cause that let it happen, not just this case, and add a check that would have caught it. Log it as a `failure` in the diary.

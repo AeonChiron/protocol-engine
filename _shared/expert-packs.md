@@ -6,14 +6,20 @@ Built with the method: [questions/expert-imitation](../questions/expert-imitatio
 An imitation is only as good as the person's real words in front of the AI when it answers, and its closeness is known only by testing it on real answers that were hidden from it.
 
 ## A pack (`library/<expert>/`)
-1. `sources/raw/` - originals, never edited: transcripts of talks, interviews, podcasts, Q&As; open papers; their own writing. Mostly free public sources; copyrighted books only privately, quoted in short lines.
-2. `qa/` - their real question-and-answer pairs, one file per source, each pair dated and cited `(key position)`. This is what gets pulled.
-3. `card.md` - one page, always loaded first: what they own (the seat's decisions), their method as steps, their positions (each tied to a quote), where they break from consensus, what they reject, when they changed their mind (dated).
-4. `test.md` - the pack's score.
+A pack is an ICM knowledge bundle built from sources: follow `bundle-from-sources.md` (in `questions/memory-system/sources/raw/icm-architect/references/`) slice by slice, with its checks. What we add or change is listed here only.
+
+1. `sources/raw/` - verbatim originals, never edited. Transcripts come from `_tools/fetch_transcript.py` (one `[mm:ss]` line per paragraph, so `quotes.py` can check positions); papers keep `Page N` lines. One source note per source in `sources/` (how to cite, transcription errors, gaps).
+2. `concepts/` - one position per file: the position in two or three sentences, **In their words** (verbatim, cited `"..." (key mm:ss)`), **Where it stops** (their own limits and hedges), Note (our reading, marked), Related. This is what keeps the views faithful.
+3. `qa/` - their real question-and-answer pairs, made the InterviewSim way: attribute each turn to a speaker, keep only the expert's own answers, pair each with the question asked, date it and cite it. This is what gets pulled.
+4. `card.md` - the always-load layer: one line each for what they own, their method, where they break from consensus, what they reject, when they changed their mind. Every line links to its concept; the card holds no claim of its own.
+5. `test.md` - the pack's score.
+
+Checks: `python -I _tools/quotes.py library/<expert>` and `python -I _tools/links.py` pass; no stub left.
+One deliberate break from ICM: its schema describes people by role, never by name. Here the expert IS the subject, so the expert is named; everyone else in the sources is still described by role.
 
 ## Answering as the expert
 1. Read `card.md`.
-2. Pull from `qa/` the ~50 pairs most similar to the question and the ~50 most recent.
+2. Pull from `qa/` the ~100 pairs most similar to the question (InterviewSim's best measured setting for matching content). Our own variant, 50 similar + 50 newest, is untested: the pack test compares the two.
 3. Answer from those. Every claim about what they think cites a pulled pair; anything beyond them is labelled APPLICATION ("their likely view").
 4. Never state a fact about the person from model memory.
 5. Each council member answers in its own call, with only its own pack.
