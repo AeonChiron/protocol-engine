@@ -7,7 +7,7 @@ updated: 2026-12-18
 
 # Engine rebuild
 
-Owner: Seed · Questions asked: [questions.md](questions.md) · Thread: "Rebuild the engine on files and folders" · Ready steps: `python -I _tools/next.py projects/engine-rebuild` · Rules: [memory](../../_shared/memory.md)
+Owner: Seed · Big picture: [roadmap.md](roadmap.md) · Questions asked: [questions.md](questions.md) · Thread: "Rebuild the engine on files and folders" · Ready steps: `python -I _tools/next.py projects/engine-rebuild` · Rules: [memory](../../_shared/memory.md)
 
 ## Profile
 - [goal] One engine that answers "what's the best way to do X?", equally good for anyone; Seed's use is one variation (said, as of 2026-12-18)
