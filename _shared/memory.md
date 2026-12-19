@@ -18,7 +18,7 @@ A record's `CONTEXT.md` holds a status line in frontmatter and a profile of at m
 - A fact that changes is never edited in place: mark the old line `superseded YYYY-MM-DD` and move it to `## History` at the bottom; write the new line.
 
 ## Steps
-`steps.json` lists the work. Each step: `id`, `title`, `depends_on`, `defer_until`, `done`, `done_on`. In a session, only `done` and `done_on` may change. Steps are added, removed or reordered only at a review. `python -I _tools/next.py <record>` shows what is ready: not done, every dependency done, not deferred past today. The person sees only the ready steps.
+`steps.json` lists the work. Each step: `id`, `title`, `depends_on`, `defer_until`, `done`, `done_on`, and once done `evidence`: the path of the file that proves it (an output, or a check file in `<record>/checks/<id>.md` whose first line is `pass` or `fail: <why>`, as in ICM). In a session, only `done`, `done_on` and `evidence` may change. Steps are added, removed or reordered only at a review. `python -I _tools/next.py <record>` shows what is ready: not done, every dependency done, not deferred past today. The person sees only the ready steps.
 
 ## The diary
 `log.md`, append-only. One entry per event: `## [YYYY-MM-DD] type | title`, then at most 3 lines that point to files instead of repeating them. Types: session, decision, setback, win, change, failure. A `failure` entry has three lines: what went wrong; the cause that let it happen (keep asking why until the answer is a rule, template, tool or missing check); what changed so it cannot happen again, and the check that now catches it. Never used to make a decision; decisions come from the now-file and steps. Past a month, old entries may be summarised into one line each; the originals go to `_archive/`, never deleted.
@@ -37,7 +37,7 @@ A record's `CONTEXT.md` holds a status line in frontmatter and a profile of at m
 3. Flip `done` on finished steps; run `python -I _tools/check_steps.py <record>`.
 4. Append one diary entry.
 5. Regenerate indexes: `python -I _tools/index.py questions projects`.
-6. Snapshot: commit and push (git), message = the diary title. On the shared project mount add `-c safe.directory=*`.
+6. Snapshot: run `python -I _tools/privacy.py` and `python -I _tools/audit.py`; both must pass. Then commit and push (git), message = the diary title. On the shared project mount add `-c safe.directory=*`.
 
 ## When files disagree
 Use the trust order in [schema](../_meta/schema.md).

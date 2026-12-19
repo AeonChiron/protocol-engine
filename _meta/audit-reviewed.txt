@@ -1,0 +1,3 @@
+# Pairs a person or a separate AI judged fine (not a clash, not a copy). Format: A || B (first 60 chars each)
+# 2026-12-18: a pointer to the trust order, not a second copy of it
+the trust order in _meta/schema.md || Use the trust order in schema.

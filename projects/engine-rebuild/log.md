@@ -34,3 +34,11 @@ Fixed: step 3 quotes every cell from `sources/raw/`; `_tools/check_study.py` fai
 
 ## [2026-12-18] change | ICM audit against the real skill files; memory study redone from sources
 27 quotes checked, pass. From the sources: session start re-runs central done checks (Anthropic coding prompt); Letta dropped, ICM always-load layer owns the profile; Basic Memory line format and claude-mem rule approval confirmed. Expert packs are now ICM bundles-from-sources (`_shared/expert-packs.md`). Method step 2: reuse existing data and tools first.
+
+## [2026-12-18] failure | Memory backtest: 3 of 15 break-tests failed; causes fixed
+What went wrong: a step could be marked done with no proof; two clashing rules in different files went unnoticed; a personal file nearly went to the public repo (auto mode stopped it, none of our tools did).
+Cause: "done" needed only a date; no rule scan existed; privacy was a rule in memory.md with no check.
+Fixed: done needs `evidence` (a file; a check file must say pass), enforced by `check_steps.py`; `_tools/audit.py` (Beads rules-audit method, saved as `questions/memory-system/sources/raw/beads-rules.go`); `_tools/privacy.py` runs before every push. `_tools/break_tests.py` keeps all 15 tests; 15/15 pass.
+
+## [2026-12-19] review | Steps gain an `evidence` field; A01-A06, B01 backfilled; A09 done
+Evidence files in `checks/`. Session end now runs privacy.py and audit.py before the push.

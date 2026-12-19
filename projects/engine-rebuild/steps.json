@@ -6,7 +6,8 @@
    "depends_on": [],
    "defer_until": null,
    "done": true,
-   "done_on": "2026-12-18"
+   "done_on": "2026-12-18",
+   "evidence": "AGENTS.md"
   },
   {
    "id": "A02",
@@ -16,7 +17,8 @@
    ],
    "defer_until": null,
    "done": true,
-   "done_on": "2026-12-18"
+   "done_on": "2026-12-18",
+   "evidence": "method/CONTEXT.md"
   },
   {
    "id": "A03",
@@ -26,7 +28,8 @@
    ],
    "defer_until": null,
    "done": true,
-   "done_on": "2026-12-18"
+   "done_on": "2026-12-18",
+   "evidence": "questions/memory-system/CONTEXT.md"
   },
   {
    "id": "A04",
@@ -36,7 +39,8 @@
    ],
    "defer_until": null,
    "done": true,
-   "done_on": "2026-12-18"
+   "done_on": "2026-12-18",
+   "evidence": "questions/expert-imitation/CONTEXT.md"
   },
   {
    "id": "A05",
@@ -47,7 +51,8 @@
    ],
    "defer_until": null,
    "done": true,
-   "done_on": "2026-12-18"
+   "done_on": "2026-12-18",
+   "evidence": "projects/engine-rebuild/checks/A05.md"
   },
   {
    "id": "A06",
@@ -57,7 +62,8 @@
    ],
    "defer_until": null,
    "done": true,
-   "done_on": "2026-12-18"
+   "done_on": "2026-12-18",
+   "evidence": "projects/engine-rebuild/checks/A06.md"
   },
   {
    "id": "A07",
@@ -86,8 +92,9 @@
     "A05"
    ],
    "defer_until": null,
-   "done": false,
-   "done_on": null
+   "done": true,
+   "done_on": "2026-12-19",
+   "evidence": "projects/engine-rebuild/checks/A09.md"
   },
   {
    "id": "A10",
@@ -117,7 +124,8 @@
    ],
    "defer_until": null,
    "done": true,
-   "done_on": "2026-12-18"
+   "done_on": "2026-12-18",
+   "evidence": "projects/engine-rebuild/questions.md"
   },
   {
    "id": "B02",

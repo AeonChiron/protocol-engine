@@ -4,7 +4,8 @@
     python -I _tools/check_steps.py projects/<slug> [--against OLD.json] [--review]
 
 Always checks: unique ids, every dependency exists, no cycles, a done step has done_on and all
-its dependencies done, dates are YYYY-MM-DD.
+its dependencies done, dates are YYYY-MM-DD, and a done step names its proof: `evidence`, a
+path from the repo root that exists (a file whose first line is pass/fail must say pass).
 --against OLD.json (e.g. the last committed version): in a normal session only `done` and
 `done_on` may change; adding, removing or editing steps fails unless --review is given.
 Standard library only.
@@ -17,7 +18,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from steps_lib import load  # noqa: E402
 
-FLIP = {"done", "done_on"}
+FLIP = {"done", "done_on", "evidence"}
 
 
 def is_date(v):
@@ -33,6 +34,9 @@ def main(argv):
         print(__doc__)
         return 2
     path, data = load(argv[0])
+    root = Path(path).resolve().parent
+    while root != root.parent and not (root / "AGENTS.md").exists():
+        root = root.parent
     steps = data.get("steps", [])
     errors = []
     ids = [s.get("id") for s in steps]
@@ -49,6 +53,17 @@ def main(argv):
         if s.get("done"):
             if not is_date(s.get("done_on")):
                 errors.append(f"{sid}: done but done_on is not a date")
+            ev = s.get("evidence")
+            if not ev:
+                errors.append(f"{sid}: done but names no evidence")
+            else:
+                f = root / ev
+                if not f.exists():
+                    errors.append(f"{sid}: evidence {ev} does not exist")
+                elif f.is_file():
+                    first = f.read_text(encoding="utf-8", errors="replace").lstrip().split("\n", 1)[0].lower()
+                    if first.startswith("fail"):
+                        errors.append(f"{sid}: evidence {ev} says {first[:60]}")
             for d in s.get("depends_on", []):
                 if d in by_id and not by_id[d].get("done"):
                     errors.append(f"{sid}: done before its dependency {d}")
