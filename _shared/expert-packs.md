@@ -19,7 +19,7 @@ One deliberate break from ICM: its schema describes people by role, never by nam
 
 ## Answering as the expert
 1. Read `card.md`.
-2. Pull from `qa/` the ~100 pairs most similar to the question (InterviewSim's best measured setting for matching content). Our own variant, 50 similar + 50 newest, is untested: the pack test compares the two.
+2. Pull from `qa/` the 50 pairs most similar to the question plus their 50 most recent pairs (InterviewSim's Hybrid-100: best content match under two of its three judges). The 100 most similar alone kept personality slightly better; the pack test compares the two.
 3. Answer from those. Every claim about what they think cites a pulled pair; anything beyond them is labelled APPLICATION ("their likely view").
 4. Never state a fact about the person from model memory.
 5. Each council member answers in its own call, with only its own pack.

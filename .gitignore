@@ -2,3 +2,8 @@ __pycache__/
 *.pyc
 .DS_Store
 _meta/keep-out.txt
+# Full text of copyrighted papers and talks: kept on the private project drive, never pushed while the repo is public.
+# privacy.py also fails any sources/raw file not listed in _meta/public-sources.txt.
+questions/expert-imitation/sources/raw/interviewsim-2026.md
+questions/engine-leadership/sources/raw/selection-bottleneck-2026.md
+questions/memory-system/sources/raw/karpathy-llm-wiki.md

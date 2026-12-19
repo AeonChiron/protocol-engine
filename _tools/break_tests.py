@@ -90,6 +90,10 @@ def t_private_leak(r):
     (r / "personal/seed").mkdir(parents=True); (r / "personal/seed/x.md").write_text("x")
     return run(r, "_tools/privacy.py")[0] != 0
 
+def t_unlisted_source_copy(r):
+    d = r / "questions/memory-system/sources/raw"; (d / "someone-book.md").write_text("full text")
+    return run(r, "_tools/privacy.py")[0] != 0
+
 def t_private_tag(r):
     (r / "_shared/x.md").write_text("a <private>secret</private> b")
     return run(r, "_tools/privacy.py")[0] != 0

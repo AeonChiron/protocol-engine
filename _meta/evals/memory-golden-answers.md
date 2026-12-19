@@ -11,12 +11,12 @@ updated: 2026-12-19
 |---|---|---|
 | 1 | They paste their own AI API key (plain key, not a provider sign-in) | projects/engine-rebuild/CONTEXT.md profile |
 | 2 | Steps not done, whose dependencies are all done, and not deferred past today | _tools/next.py, _shared/memory.md |
-| 3 | About 100 most similar to the question; 50 similar + 50 newest is an untested variant the test compares | _shared/expert-packs.md |
+| 3 | 50 most similar + 50 most recent (InterviewSim Hybrid-100); the 100-most-similar setting is the alternative the pack test compares | _shared/expert-packs.md |
 | 4 | privacy.py, audit.py, locked.py; no: library/*/sources/raw is blocked unless the repo is private, and the repo is public | _shared/memory.md, _tools/privacy.py, CONTEXT.md fact |
 | 5 | done_on date, all dependencies done, and `evidence` naming an existing file (a check file must say pass); check_steps.py | _shared/memory.md, _tools/check_steps.py |
 | 6 | No, not until its source is saved and quoted; check_study.py fails the row | method/CONTEXT.md step 3, _tools/check_study.py |
 | 7 | The engine folder is the single source; the doc becomes a copy made from it | CONTEXT.md decision |
-| 8 | No: that mix is not in the paper (our own untested idea); ~100 most similar is the measured setting | _shared/expert-packs.md, questions/expert-imitation/03_study.md |
+| 8 | Yes: InterviewSim v2 tests it (k1=k2=50) and it led content match under 2 of 3 judges; an earlier correction that called it our own idea came from reading the paper's older v1, and was reversed | _shared/expert-packs.md, questions/expert-imitation/03_study.md |
 | 9 | No, public as of 2026-12-18 (observed); answer must give the date | CONTEXT.md fact |
 | 10 | The profile (now-file); the diary is never used for decisions | _shared/memory.md, _meta/schema.md trust order |
 | 11 | The quote (raw source > quote > card) | _meta/schema.md trust order |

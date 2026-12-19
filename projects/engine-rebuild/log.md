@@ -48,3 +48,10 @@ Taken: blocker calls an early review (`_shared/breakdown.md` rule 6); Seed's sai
 
 ## [2026-12-19] failure | Blind golden run: 15/15 answers right, but rules had drifted between files
 Cause: a rule copied into a tool's docstring and the method kept the old wording after the rule changed; diary types were never checked. Fix: docstrings point to the rule's one home; audit.py checks diary types; results in `_meta/evals/runs/2026-12-19.md`. break_tests 17/17.
+
+## [2026-12-19] failure | A "correction" was itself wrong: the 50+50 hybrid IS in InterviewSim
+What went wrong: on 2026-12-18 I removed "50 similar + 50 recent" as not in the paper, checking it through a fetched summary that served the older v1. The saved v2 (2026-10-01) tests it: "We use k_{1}=k_{2}=50" and it led content match under 2 of 3 judges.
+Cause: a correction made from a summary instead of the saved latest source; versions were not recorded. Fix: rule restored in `_shared/expert-packs.md`; study row now quotes the saved v2; method step 2 records the version and takes the latest; golden answers 3 and 8 updated.
+
+## [2026-12-19] change | Full copies of papers stay private; public sources listed with licences
+`_meta/public-sources.txt` lists raw files allowed in the public repo (open licence checked); `privacy.py` fails any other sources/raw file. Karpathy's gist (no licence) taken out of the public tree. SUMMARY rows allowed in study tables but cannot own a job. break_tests 18/18.

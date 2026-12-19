@@ -3,7 +3,7 @@
     python -I _tools/check_study.py questions/<slug>
 
 A row is a table line in 03_study.md (header and divider skipped). A row passes when it holds at
-least one quote cited "..." (key position) whose key is a file in that record's sources/raw/.
+least one quote cited, or is marked SUMMARY (listed, but it cannot own a job), "..." (key position) whose key is a file in that record's sources/raw/.
 Then quotes.py checks the quotes themselves. Prints pass or fail lines; exit 1 on fail.
 """
 import re, subprocess, sys
@@ -33,8 +33,10 @@ def main():
         for r in rows:
             name = r.strip("|").split("|")[0].strip()[:40]
             cited = [m.group(2) for m in QUOTE.finditer(r.replace("\u201c", '"').replace("\u201d", '"'))]
-            if not cited:
-                problems.append(f"row '{name}': no quote from a saved source")
+            if not cited and "SUMMARY" in r:
+                print(f"note: row '{name}' is SUMMARY only: it may not own a job until its source is saved")
+            elif not cited:
+                problems.append(f"row '{name}': no quote from a saved source (or mark it SUMMARY)")
             for k in cited:
                 if k not in keys:
                     problems.append(f"row '{name}': source key '{k}' is not in sources/raw/")
