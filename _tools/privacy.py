@@ -2,8 +2,8 @@
 
     python -I _tools/privacy.py [--private-repo]
 
-Fails on: files under personal/ or clients/, full source copies under library/*/sources/raw/
-(unless --private-repo, i.e. the remote is private); text inside <private> tags; any email address
+Fails on: files under personal/ or clients/ and full source copies under library/*/sources/raw/
+while the remote is public (pass --private-repo only once the repo is really private); text inside <private> tags; any email address
 except noreply@anthropic.com; any phrase in _meta/keep-out.txt (that file stays local: it is in
 .gitignore, because listing the phrases would publish them). Exit 1 on any hit.
 """

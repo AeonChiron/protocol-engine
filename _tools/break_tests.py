@@ -82,6 +82,10 @@ def t_rule_stored_twice(r):
     with open(r / "_shared/breakdown.md", "a") as f: f.write("\n- Read a record's CONTEXT.md first and update it last.\n")
     return run(r, "_tools/audit.py")[0] != 0
 
+def t_unknown_diary_type(r):
+    with open(r / "projects/engine-rebuild/log.md", "a") as f: f.write("\n## [2026-12-19] musing | x\n")
+    return run(r, "_tools/audit.py")[0] != 0
+
 def t_private_leak(r):
     (r / "personal/seed").mkdir(parents=True); (r / "personal/seed/x.md").write_text("x")
     return run(r, "_tools/privacy.py")[0] != 0

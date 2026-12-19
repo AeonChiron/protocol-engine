@@ -9,7 +9,7 @@ updated: 2026-12-19
 
 From Gemini's review (2026-12-19), built from this engine's real history. The answering AI gets a copy of the engine WITHOUT `memory-golden-answers.md`, reads only files, and must cite the file for each answer or say it does not know. A separate scorer compares with the answers file.
 
-Scores per run: correct and cited (%), stale facts used (count), said "don't know" when it should (%), invented an answer (count), tokens used. Results go in `runs/<date>.md`. Add a question whenever a real mistake is found.
+Scores per run: correct and cited (%), stale facts used (count), said "don't know" when it should (%), invented an answer (count), tokens used. Results go in `_meta/evals/runs/<date>.md` (first: [2026-12-19](runs/2026-12-19.md)). Add a question whenever a real mistake is found.
 
 ## Direct lookup
 1. How do users of the app pay for the AI: do they sign in with a provider or bring something?

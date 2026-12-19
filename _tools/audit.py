@@ -7,7 +7,7 @@ keywords = words minus stop words; two rules share scope when keyword overlap (J
 they clash when an action word sits in one rule's "do" and the other's "don't"; they are
 merge candidates (stored twice) at overlap >= 0.6. Our change: rules here are sentences, not
 **Do:**/**Don't:** blocks, so a sentence with a negation counts as a "don't"; plural -s is dropped.
-Orphans (Karpathy wiki lint): a page no other page links to. Warning only.
+Diary headings must use a type listed in _shared/memory.md.\nOrphans (Karpathy wiki lint): a page no other page links to. Warning only.
 A script finds candidates; a person or a separate AI call decides each one. A pair judged fine
 goes in _meta/audit-reviewed.txt as "<first 60 chars of A> || <first 60 chars of B>".
 Exit 1 when a clash or a merge candidate is found.
@@ -71,6 +71,16 @@ def main():
             linked.add((p.parent / m.group(1)).resolve())
     orphans = [str(p.relative_to(ROOT)) for p in pages if p.resolve() not in linked
                and p.name not in ("AGENTS.md", "CLAUDE.md", "GEMINI.md", "_index.md")]
+    mem = (ROOT / "_shared/memory.md").read_text(encoding="utf-8")
+    m = re.search(r"Types: ([a-z, ]+)\.", mem)
+    allowed = {t.strip() for t in m.group(1).split(",")} if m else set()
+    badtypes = []
+    for log in ROOT.glob("projects/*/log.md"):
+        for h in re.findall(r"^## \[\d{4}-\d\d-\d\d\] (\w+) \|", log.read_text(encoding="utf-8"), re.M):
+            if h not in allowed:
+                badtypes.append(f"{log.relative_to(ROOT)}: diary type '{h}' is not in _shared/memory.md")
+    for b in sorted(set(badtypes)):
+        print("type?", b)
     for s, fa, sa, fb, sb in sorted(clashes, reverse=True):
         print(f"clash? ({s:.2f}) {fa}: {sa[:80]}\n            {fb}: {sb[:80]}")
     for s, fa, sa, fb, sb in sorted(dups, reverse=True):
@@ -78,7 +88,7 @@ def main():
     for o in orphans:
         print(f"orphan (warning): {o}")
     print(f"{len(rules)} rule sentences in {len(RULE_FILES)} files: {len(clashes)} possible clashes, {len(dups)} stored twice, {len(orphans)} orphans")
-    sys.exit(1 if clashes or dups else 0)
+    sys.exit(1 if clashes or dups or badtypes else 0)
 
 if __name__ == "__main__":
     main()

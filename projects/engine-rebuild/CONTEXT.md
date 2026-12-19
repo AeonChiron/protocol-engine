@@ -21,7 +21,7 @@ Owner: Seed · Big picture: [roadmap.md](roadmap.md) · Questions asked: [questi
 - [decision] Expert packs mainly from real public sources; books private, short quotes; deep scraping matters (said, as of 2026-12-18)
 - [decision] Expert closeness = advice and views only, not voice (said, as of 2026-12-18)
 - [decision] Every expert passes the hidden-newest-20% test (beat the name-only AI) before any council seat (said, as of 2026-12-18)
-- [fact] Repo github.com/AeonChiron/protocol-engine exists and was pushed, but is PUBLIC; Seed to switch it to private (observed, as of 2026-12-18)
+- [fact] Repo github.com/AeonChiron/protocol-engine is still PUBLIC; Seed to switch it to private (observed via GitHub API, as of 2026-12-19)
 - [decision] Build packs for all essential councils, Interview first; foundational councils that build and oversee the engine get backtested first (said, as of 2026-12-18)
 - [decision] Any improvement found by a test or review is applied to the system at once, logged, undoable; iteration is key (said, as of 2026-12-18)
 - [goal] Hire one leader: works alongside Seed, coordinates all councils, the most important seat; must pass the hiring rubric and a backtest (said, as of 2026-12-18)
@@ -40,3 +40,4 @@ Owner: Seed · Big picture: [roadmap.md](roadmap.md) · Questions asked: [questi
 - Merge /resolve into the method? ([proposal](../../_meta/proposals.md))
 
 ## History
+- [fact] Repo github.com/AeonChiron/protocol-engine exists and was pushed, but is PUBLIC; Seed to switch it to private (observed, as of 2026-12-18; superseded 2026-12-19)

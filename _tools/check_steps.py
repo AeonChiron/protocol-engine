@@ -3,11 +3,9 @@
 
     python -I _tools/check_steps.py projects/<slug> [--against OLD.json] [--review]
 
-Always checks: unique ids, every dependency exists, no cycles, a done step has done_on and all
-its dependencies done, dates are YYYY-MM-DD, and a done step names its proof: `evidence`, a
-path from the repo root that exists (a file whose first line is pass/fail must say pass).
---against OLD.json (e.g. the last committed version): in a normal session only `done` and
-`done_on` may change; adding, removing or editing steps fails unless --review is given.
+Enforces the steps rules in _shared/memory.md (their one home): unique ids, dependencies exist,
+no cycles, dates, and for a done step: done_on, dependencies done, evidence that exists and says pass.
+--against OLD.json: fails on any change except the fields a session may flip, unless --review.
 Standard library only.
 """
 import datetime
