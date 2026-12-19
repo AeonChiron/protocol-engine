@@ -13,6 +13,7 @@ A pack is an ICM knowledge bundle built from sources: follow `bundle-from-source
 3. `qa/` - their real question-and-answer pairs, made the InterviewSim way: attribute each turn to a speaker, keep only the expert's own answers, pair each with the question asked, date it and cite it. This is what gets pulled.
 4. `card.md` - the always-load layer: one line each for what they own, their method, where they break from consensus, what they reject, when they changed their mind. Every line links to its concept; the card holds no claim of its own.
 5. `test.md` - the pack's score.
+6. `CONTEXT.md` - the router: card first; `concepts/` through its index, split into topic folders past 30 files; `qa/` only through the pull tool; `test/` held-out answers never loaded when answering. Shape: [shapes](../projects/engine-rebuild/shapes.md).
 
 Checks: `python -I _tools/quotes.py library/<expert>` and `python -I _tools/links.py` pass; no stub left.
 One deliberate break from ICM: its schema describes people by role, never by name. Here the expert IS the subject, so the expert is named; everyone else in the sources is still described by role.

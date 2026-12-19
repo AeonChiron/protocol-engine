@@ -64,3 +64,7 @@ D00a, D00b done (evidence `questions/engine-leadership/hiring-leader.md`). Next:
 
 ## [2026-12-19] decision | Seed: Burgman is the Leader
 No head-to-head with Cooke. Next: Burgman pack (H4) + hidden-answer test (H5) of the pack; Cooke, Budescu alternates.
+
+## [2026-12-19] failure | Folders could grow without a stated way to find things in them
+What went wrong: Seed asked for finer folders so every lookup is exact. `_tools/` (12 scripts), `_meta/`, `_meta/evals/` and `_templates/` had no router; the golden-test answers sat beside the questions with no "do not load" line.
+Cause: ICM's "each level keeps its own small catalog" was followed by hand, with no check. Fix: `_shared/folders.md` (split rules, three ways to find things), `_tools/check_folders.py` (run at session end), routers added, planned shapes in `projects/engine-rebuild/shapes.md`. break_tests 20/20.

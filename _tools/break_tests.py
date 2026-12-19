@@ -109,13 +109,22 @@ def t_locked_line_removed(r):
     f.write_text("\n".join(lines))
     return run(r, "_tools/locked.py")[0] != 0
 
+def t_folder_without_route(r):
+    d = r / "library/someone/concepts"; d.mkdir(parents=True)
+    for i in range(8): (d / f"c{i}.md").write_text("x")
+    return run(r, "_tools/check_folders.py")[0] != 0
+
+def t_oversized_file(r):
+    (r / "_shared/huge.md").write_text("word " * 8000)
+    return run(r, "_tools/check_folders.py")[0] != 0
+
 def t_session_load_small(r):
     n = sum(len((r / f).read_text()) for f in ["AGENTS.md", "projects/engine-rebuild/CONTEXT.md", "_shared/memory.md"])
     return n / 4 < 8000
 
 def t_clean_copy_passes(r):
     return all(run(r, *a)[0] == 0 for a in [("_tools/links.py",), ("_tools/check_steps.py", "projects/engine-rebuild"),
-               ("_tools/audit.py",), ("_tools/privacy.py",), ("_tools/locked.py",), ("_tools/check_study.py", "questions/memory-system")])
+               ("_tools/audit.py",), ("_tools/privacy.py",), ("_tools/locked.py",), ("_tools/check_folders.py",), ("_tools/check_study.py", "questions/memory-system")])
 
 TESTS = [v for k, v in list(globals().items()) if k.startswith("t_")]
 

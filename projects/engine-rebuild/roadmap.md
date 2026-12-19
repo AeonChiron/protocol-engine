@@ -17,3 +17,5 @@ TreeHouse: a person talks to an animated guide. It finds their #1 bottleneck, re
 | H | Learn: outcome scoreboard, proposals loop | first rule improved from real results | 0 |
 
 Overall: about 15%. All 75 steps (A01-H04, broken down by [breakdown rules](../../_shared/breakdown.md)) are in [steps.json](steps.json); run `python -I _tools/next.py projects/engine-rebuild` for what is ready now.
+
+Planned folder shapes for the stages, client records and expert packs: [shapes.md](shapes.md).

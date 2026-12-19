@@ -14,7 +14,7 @@ One question drives everything here: **what is the best way to do this?** The en
 | `_meta/` | schema (file types, labels, trust order) and proposed rule changes |
 | `library/`, `clients/`, `personal/` | expert packs, client records, Seed's private councils (created on first use) |
 | `_templates/` | blank starters: new work is a copy, never a blank page |
-| `_tools/` | scripts: links, indexes, quotes, ready steps, step checks |
+| `_tools/` | scripts; [_tools/CONTEXT.md](_tools/CONTEXT.md) says which to run when |
 
 ## Route by what just happened
 
@@ -26,6 +26,7 @@ One question drives everything here: **what is the best way to do this?** The en
 | continuing ongoing work | that record's `CONTEXT.md` in `projects/`, then `python -I _tools/next.py projects/<slug>` | the next ready step |
 | asked for status | [projects/_index.md](projects/_index.md), [questions/_index.md](questions/_index.md), then each record's status line | report what exists |
 | breaking work into steps | [_shared/breakdown.md](_shared/breakdown.md) | |
+| making a folder or one grows past 7 files | [_shared/folders.md](_shared/folders.md) | `python -I _tools/check_folders.py` |
 | writing or reading any memory | [_shared/memory.md](_shared/memory.md) | its session-end list |
 | building or testing an expert | [_shared/expert-packs.md](_shared/expert-packs.md) | the pack's test |
 | two files disagree | the trust order in [_meta/schema.md](_meta/schema.md) | |
