@@ -61,3 +61,6 @@ Cause: a correction made from a summary instead of the saved latest source; vers
 
 ## [2026-12-19] decision | Seed: Tetlock stays Auditor; Burgman and Cooke are Leader finalists
 D00a, D00b done (evidence `questions/engine-leadership/hiring-leader.md`). Next: D00c packs + hidden-answer test; sources gathered on Seed's PC once the repo is private (A07).
+
+## [2026-12-19] decision | Seed: Burgman is the Leader
+No head-to-head with Cooke. Next: Burgman pack (H4) + hidden-answer test (H5) of the pack; Cooke, Budescu alternates.

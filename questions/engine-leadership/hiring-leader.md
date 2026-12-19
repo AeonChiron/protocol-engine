@@ -1,6 +1,6 @@
 ---
 type: hiring
-status: finalists approved; packs next
+status: Burgman chosen by Seed; pack next
 description: Leader seat hiring record: H1 longlist, H2 gates, H3 scores (rater 1), evidence dated 2026-12-19
 updated: 2026-12-19
 ---
@@ -96,3 +96,5 @@ Gap stated plainly: no candidate has tested evidence on picking between non-nume
 
 ## Seed's decision (2026-12-19)
 Approved: Tetlock stays Auditor; finalists Burgman and Cooke. Next: H4 packs and H5 hidden-answer test for both; the better one is seated provisionally.
+
+Update, same day: Seed chose Mark A. Burgman as Leader with no further comparison ("I'm good with Burgman... I've made my choice"). Cooke and Budescu stay on the bench as alternates. Next: Burgman's pack (H4) and its hidden-answer test (H5), which checks that the pack matches his real advice better than a name-only AI.

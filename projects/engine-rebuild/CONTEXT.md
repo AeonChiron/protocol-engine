@@ -36,6 +36,7 @@ Owner: Seed · Big picture: [roadmap.md](roadmap.md) · Questions asked: [questi
 - [decision] Order of work: check ICM use, then backtest memory, then start hiring and see how the process goes (said, as of 2026-12-18)
 - [preference] Outside reviews (e.g. Gemini's): take what helps, leave what doesn't, no pressure to add (said, as of 2026-12-19)
 - [decision] Leader seat: Tetlock stays Auditor; Burgman and Cooke are the Leader finalists, to be decided by their pack tests (said, as of 2026-12-19)
+- [decision] Leader seat: Mark Burgman is the Leader; no head-to-head with Cooke (said, as of 2026-12-19). His pack still gets the hidden-answer test, which checks our copy of him, not the choice.
 
 ## Open
 - Merge /resolve into the method? ([proposal](../../_meta/proposals.md))
