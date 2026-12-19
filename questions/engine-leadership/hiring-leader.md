@@ -50,7 +50,7 @@ Cause of the gap: the first longlist came from the authors of papers already sav
 | Candidate | Why | Record (OpenAlex, 2026-12-19) | Active | Gate 2 corpus |
 |---|---|---|---|---|
 | David V. Budescu | contribution-weighted model: weight judges by what they add to the crowd (budescu-cwm-2015) | 281 works, 17,682 cites, h 66; emeritus, Fordham | 2026: quantile forecasts to identify forecaster talent | OPEN: papers, talks; no long interview found |
-| Ville A. Satopää | GJP aggregation; 2026 "independent aggregation boosts human-AI accuracy" (human-ai-aggregation-2026); LLM forecasting | 50 works, 2,767 cites, h 14; INSEAD | 2026: cognitive diversity and majority rule; LLM scoring rules | likely pass: Global Guessing podcast, Knowledge@Wharton podcast, Thinkers50, INSEAD articles (lengths not checked) |
+| Ville A. Satopää | GJP aggregation; 2026 "independent aggregation boosts human–AI accuracy" (human-ai-aggregation-2026 p 1); LLM forecasting | 50 works, 2,767 cites, h 14; INSEAD | 2026: cognitive diversity and majority rule; LLM scoring rules | likely pass: Global Guessing podcast, Knowledge@Wharton podcast, Thinkers50, INSEAD articles (lengths not checked) |
 | Ralf H. J. M. Kurvers | hybrid human-AI crowds (co-author, human-ai-aggregation-2026) | 159 works, 4,921 cites, h 40; most work is animal collective behaviour | 2026 | OPEN; seat fit weak |
 Failed freshness: Robert T. Clemen (no works since 2023), Robert L. Winkler (none on this topic since 2023).
 
