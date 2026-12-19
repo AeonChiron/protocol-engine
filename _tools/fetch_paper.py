@@ -3,7 +3,8 @@
     python -I _tools/fetch_paper.py OPENALEX_ID OUT_DIR        (e.g. W1878053330 library/x/works/a/p/sources/raw)
 
 Order: Europe PMC full-text API (if the paper has a PMC id) > the PLOS journal's own PDF (DOI 10.1371)
-> CORE, the aggregator of university archives (api.core.ac.uk, rate-limited without a key).
+> CORE, the aggregator of university archives (api.core.ac.uk). Without a key CORE gives no text and
+rate-limits; with Seed's free key saved as a network secret (header Authorization: Bearer KEY) it returns the text.
 University archives that answer programs with a "prove you're human" page are never worked around.
 PDFs keep `Page N` lines (pdftotext); XML keeps `§ Section` headings, so cite `(key p 3)` or `(key § Discussion)`.
 The file is named <first-author-surname>-<short-title>-<year>.md, so .gitignore keeps it private.
@@ -88,6 +89,11 @@ def main(argv):
         c, code, _ = get(f"https://api.core.ac.uk/v3/search/works/?q=doi:%22{doi}%22&limit=3")
         if code == 200:
             for hit in json.loads(c).get("results", []):
+                ft = hit.get("fullText") or ""
+                if len(ft) > 2000 and not ft.startswith("Not available"):
+                    # with a free CORE key (saved as a network secret for api.core.ac.uk) the API returns the text itself
+                    text, via = "\n§ Full text (CORE, no page numbers)\n" + ft, f"CORE API full text (work {hit.get('id')})"
+                    break
                 url = hit.get("downloadUrl") or ""
                 if url:
                     tmp = Path(tempfile.mkdtemp()) / "c.pdf"
