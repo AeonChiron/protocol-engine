@@ -398,8 +398,9 @@
     "B01"
    ],
    "defer_until": null,
-   "done": false,
-   "done_on": null
+   "done": true,
+   "done_on": "2026-12-19",
+   "evidence": "questions/engine-leadership/hiring-leader.md"
   },
   {
    "id": "D00b",
@@ -408,8 +409,9 @@
     "D00a"
    ],
    "defer_until": null,
-   "done": false,
-   "done_on": null
+   "done": true,
+   "done_on": "2026-12-19",
+   "evidence": "questions/engine-leadership/hiring-leader.md"
   },
   {
    "id": "D00c",

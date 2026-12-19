@@ -1,6 +1,6 @@
 ---
 type: hiring
-status: shortlist, waiting on Seed
+status: finalists approved; packs next
 description: Leader seat hiring record: H1 longlist, H2 gates, H3 scores (rater 1), evidence dated 2026-12-19
 updated: 2026-12-19
 ---
@@ -93,3 +93,6 @@ Agreement: within 1 point on every criterion. Gate 2: Satopää PASS (Thinkers50
 | Excluded by conflict | Tetlock, Mellers, Satopää | highest track records, but tied to the Auditor seat | only if Tetlock leaves the Auditor seat (Seed's call) |
 
 Gap stated plainly: no candidate has tested evidence on picking between non-numeric advice. That step runs on the procedure in [05_combine](05_combine.md) (a separate judge, tested on our golden questions); until the judge passes, Seed picks.
+
+## Seed's decision (2026-12-19)
+Approved: Tetlock stays Auditor; finalists Burgman and Cooke. Next: H4 packs and H5 hidden-answer test for both; the better one is seated provisionally.

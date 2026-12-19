@@ -58,3 +58,6 @@ Cause: a correction made from a summary instead of the saved latest source; vers
 
 ## [2026-12-19] session | Leader seat: H0 to shortlist, two blind raters
 13 papers saved (private), study quotes checked; Leader procedure in `questions/engine-leadership/05_combine.md`; shortlist Burgman, Cooke (alternate Budescu) in `hiring-leader.md`. Rater 2 found a too-narrow longlist (failure: authors of saved papers only); fixed by `_shared/hiring.md` rule 1. Waiting on Seed: design, finalists, Tetlock conflict.
+
+## [2026-12-19] decision | Seed: Tetlock stays Auditor; Burgman and Cooke are Leader finalists
+D00a, D00b done (evidence `questions/engine-leadership/hiring-leader.md`). Next: D00c packs + hidden-answer test; sources gathered on Seed's PC once the repo is private (A07).

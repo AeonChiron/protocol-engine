@@ -35,6 +35,7 @@ Owner: Seed · Big picture: [roadmap.md](roadmap.md) · Questions asked: [questi
 - [preference] When something fails, fix the underlying cause, not the single case; include clever tests that try to break the memory (said, as of 2026-12-18)
 - [decision] Order of work: check ICM use, then backtest memory, then start hiring and see how the process goes (said, as of 2026-12-18)
 - [preference] Outside reviews (e.g. Gemini's): take what helps, leave what doesn't, no pressure to add (said, as of 2026-12-19)
+- [decision] Leader seat: Tetlock stays Auditor; Burgman and Cooke are the Leader finalists, to be decided by their pack tests (said, as of 2026-12-19)
 
 ## Open
 - Merge /resolve into the method? ([proposal](../../_meta/proposals.md))
