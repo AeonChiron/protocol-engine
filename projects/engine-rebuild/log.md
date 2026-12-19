@@ -55,3 +55,6 @@ Cause: a correction made from a summary instead of the saved latest source; vers
 
 ## [2026-12-19] change | Full copies of papers stay private; public sources listed with licences
 `_meta/public-sources.txt` lists raw files allowed in the public repo (open licence checked); `privacy.py` fails any other sources/raw file. Karpathy's gist (no licence) taken out of the public tree. SUMMARY rows allowed in study tables but cannot own a job. break_tests 18/18.
+
+## [2026-12-19] session | Leader seat: H0 to shortlist, two blind raters
+13 papers saved (private), study quotes checked; Leader procedure in `questions/engine-leadership/05_combine.md`; shortlist Burgman, Cooke (alternate Budescu) in `hiring-leader.md`. Rater 2 found a too-narrow longlist (failure: authors of saved papers only); fixed by `_shared/hiring.md` rule 1. Waiting on Seed: design, finalists, Tetlock conflict.

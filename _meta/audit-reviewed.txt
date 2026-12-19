@@ -1,3 +1,5 @@
 # Pairs a person or a separate AI judged fine (not a clash, not a copy). Format: A || B (first 60 chars each)
 # 2026-12-18: a pointer to the trust order, not a second copy of it
 the trust order in _meta/schema.md || Use the trust order in schema.
+# 2026-12-19: both only say the old files live outside the repo; no clash
+use   in the project files, outside this repo, and do not ed || The rubric itself (H0-H8) is   in the project files, outside
