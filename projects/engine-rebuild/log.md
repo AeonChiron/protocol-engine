@@ -85,3 +85,7 @@ Cause: the tool assumed one flat source folder. Fix: it reads every `sources/raw
 
 ## [2026-12-19] win | Burgman's Leader playbook, first draft
 6 jobs (choose who answers, word the question, run the rounds, combine or choose, weigh members, hand to Seed), 34 quotes from 5 sources, all checked word for word. Gaps marked OPEN: advice in words (not numbers), and his book. Free full texts so far: 5 papers + the interview; archives block programs (CORE key asked of Seed).
+
+## [2026-12-19] failure | The corpus gate passed material we could not fetch
+What went wrong: Burgman passed gate 2 on his public corpus, but this cloud session could fetch only 5 of 43 free papers (archives block programs; the book is paywalled). Seed: "he clearly passed all the requirements to get all the files".
+Cause: the gate checked that material exists, not that our tools can get it. Fix: `_shared/hiring.md` rule 5 (count only fetched full texts; record N of M). Missing papers: 12 PDFs listed for Seed's PC.
