@@ -75,3 +75,6 @@ Cause: a split by someone else's labels, not by what a question asks. Fix: `cata
 
 ## [2026-12-19] change | Transcripts now come the Lasso way
 Seed: use Lasso's interface for interviews. `_tools/fetch_transcript.py` copies Lasso's track choice and cleanup (Lasso.cs) and keeps [mm:ss] per paragraph for quote checks; audio with no captions falls back to speech-to-text.
+
+## [2026-12-19] change | Seat playbooks and a fixed lookup order (Seed's idea)
+`_shared/expert-packs.md`: `playbook/` per seat (one file per everyday job, every step quoted), then concepts, Q&A pull, sources, then the next best option; log which step answered. Burgman's ecology works catalogued but not read for the Leader seat.

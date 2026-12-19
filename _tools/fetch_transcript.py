@@ -109,7 +109,11 @@ def stamp(t):
 def whisper(audio):
     from faster_whisper import WhisperModel
     m = WhisperModel("small.en", device="cpu", compute_type="int8")
-    segs, info = m.transcribe(str(audio), language="en", vad_filter=True, beam_size=1)
+    # decode with ffmpeg ourselves: some PyAV versions break faster-whisper's own loader (seen 2026-12-19)
+    import numpy as np
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(audio), "-f", "s16le", "-ac", "1", "-ar", "16000", "-"],
+                         capture_output=True, check=True).stdout
+    segs, info = m.transcribe(np.frombuffer(raw, np.int16).astype(np.float32) / 32768.0, language="en", vad_filter=True, beam_size=1)
     return [(s.start, s.text.strip()) for s in segs], info.duration
 
 

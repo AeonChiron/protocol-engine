@@ -38,6 +38,7 @@ Split by aspect of their work, then by part, so a question opens one small folde
 library/<expert>/
   CONTEXT.md            router: card first; then aspect, part; qa by tool only
   card.md               always-load layer, links only
+  playbook/             one file per everyday job of the seat, each step quoted from their work
   works/
     _index.md           aspects, with counts (generated from OpenAlex)
     aspects.json        the sort rules (title keywords, then OpenAlex topic)
