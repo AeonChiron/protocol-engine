@@ -1,0 +1,183 @@
+{
+ "openalex_author": "A5058593368",
+ "aspects": [
+  {
+   "slug": "expert-judgement",
+   "title": "Expert judgement: elicitation, calibration, groups, aggregation",
+   "keywords": "expert|judg|elicit|forecast|calibrat|delphi|crowd|wisdom|overconfiden|\\bIDEA\\b|aggregat|predict|intelligence|analytic|collective|voting|deliberat",
+   "topics": [
+    "Forecasting Techniques and Applications",
+    "Delphi Technique in Research",
+    "Decision-Making and Behavioral Economics",
+    "Mobile Crowdsensing and Crowdsourcing",
+    "Intelligence, Security, War Strategy",
+    "Game Theory and Voting Systems",
+    "Multi-Criteria Decision Making"
+   ],
+   "parts": [
+    {
+     "slug": "supplements-and-data",
+     "title": "supplements, data files and fragments (not papers)",
+     "keywords": "^supplement|^appendix|SWARM|documents$|^final feedback|^untitled$|^introduction$|^corrections|^monte carlo$|version \\d"
+    },
+    {
+     "slug": "elicitation-protocols",
+     "title": "elicitation protocols (IDEA, Delphi, structured)",
+     "keywords": "\\bIDEA\\b|delphi|structured|elicit|protocol|question format"
+    },
+    {
+     "slug": "calibration-and-performance",
+     "title": "calibration, overconfidence and expert performance",
+     "keywords": "calibrat|overconfiden|performance|status|accura|weight|good .*question|interval judg"
+    },
+    {
+     "slug": "groups-and-aggregation",
+     "title": "groups, crowds and aggregation",
+     "keywords": "group|crowd|aggregat|wisdom|collective|deliberat|voting|together|discussion"
+    },
+    {
+     "slug": "forecasting-and-intelligence",
+     "title": "forecasting and intelligence analysis",
+     "keywords": "forecast|predict|intelligence|analytic|ombudsman"
+    },
+    {
+     "slug": "using-experts-and-their-frailties",
+     "title": "using experts well and where they go wrong",
+     "keywords": "expert|trust|astray|frailt|wisely|judg"
+    }
+   ]
+  },
+  {
+   "slug": "research-integrity",
+   "title": "Research integrity: replication, peer review, transparency",
+   "keywords": "replica|reproduc|peer review|transparen|open science|questionable research|badge|metaresearch|meta-research|integrity|repliCATS|objectiv|statistical reform|significance testing|geographic bias|misconduct",
+   "topics": [
+    "Meta-analysis and systematic reviews",
+    "Research, Science, and Academia",
+    "Academic Publishing and Open Access",
+    "Academic integrity and plagiarism",
+    "scientometrics and bibliometrics research",
+    "Epistemology, Ethics, and Metaphysics"
+   ],
+   "parts": [
+    {
+     "slug": "replication-and-statistics",
+     "title": "replication, statistics and objectivity",
+     "keywords": "replica|reproduc|metaresearch|statistic|significance|objectiv|build on existing"
+    },
+    {
+     "slug": "publishing-and-open-science",
+     "title": "publishing, open science and credit",
+     "keywords": "publish|open|transparen|badge|plan s|credit|imperialism|geographic|celebrates"
+    },
+    {
+     "slug": "misconduct",
+     "title": "misconduct",
+     "keywords": "misconduct"
+    }
+   ]
+  },
+  {
+   "slug": "risk-and-uncertainty",
+   "title": "Risk and uncertainty: analysis, language, biosecurity",
+   "keywords": "risk|uncertain|hazard|interval arithmetic|logic tree|biosecurity",
+   "topics": [
+    "Risk and Safety Analysis",
+    "Risk Perception and Management",
+    "Mathematical and Theoretical Epidemiology and Ecology Models",
+    "Animal Disease Management and Epidemiology",
+    "Data-Driven Disease Surveillance",
+    "Genetically Modified Organisms Research"
+   ],
+   "parts": [
+    {
+     "slug": "supplements-and-data",
+     "title": "supplements, data files and fragments (not papers)",
+     "keywords": "^supplement|^appendix|SWARM|documents$|^final feedback|^untitled$|^introduction$|^corrections|^monte carlo$|version \\d"
+    },
+    {
+     "slug": "uncertainty-methods",
+     "title": "uncertainty: types, language and methods",
+     "keywords": "uncertain|linguistic|interval|logic tree|probab|fuzzy|imprecis"
+    },
+    {
+     "slug": "biosecurity-and-disease",
+     "title": "biosecurity, invasions and disease risk",
+     "keywords": "biosecur|disease|pest|invas|alien|weed|pathogen|zoonos|import|quarantin"
+    },
+    {
+     "slug": "risk-assessment-and-ranking",
+     "title": "risk assessment, ranking and management",
+     "keywords": "risk|hazard|assess|rank"
+    }
+   ]
+  },
+  {
+   "slug": "science-policy-decisions",
+   "title": "Science, policy and decisions",
+   "keywords": "decision|policy|policies|govern|policy-?makers|civil service",
+   "topics": [
+    "Environmental and Social Impact Assessments",
+    "Environmental Conservation and Management",
+    "Forest Management and Policy",
+    "Sustainability and Climate Change Governance",
+    "Land Use and Ecosystem Services",
+    "Pro-Environmental Behavior and Attitudes",
+    "Sustainable Finance and Green Bonds"
+   ],
+   "parts": [
+    {
+     "slug": "supplements-and-data",
+     "title": "supplements, data files and fragments (not papers)",
+     "keywords": "^supplement|^appendix|SWARM|documents$|^final feedback|^untitled$|^introduction$|^corrections|^monte carlo$|version \\d"
+    },
+    {
+     "slug": "decision-methods",
+     "title": "decision methods and structured decisions",
+     "keywords": "decision|criteria|trade-?off|value"
+    },
+    {
+     "slug": "science-policy-interface",
+     "title": "science meets policy and governance",
+     "keywords": "policy|polic|govern|civil service|engagement|practi"
+    }
+   ]
+  }
+ ],
+ "rest": {
+  "slug": "conservation-ecology",
+  "title": "Conservation and ecology (field science)",
+  "parts": [
+   {
+    "slug": "supplements-and-data",
+    "title": "supplements, data files and fragments (not papers)",
+    "keywords": "^supplement|^appendix|SWARM|documents$|^final feedback|^untitled$|^introduction$|^corrections|^monte carlo$|version \\d"
+   },
+   {
+    "slug": "threatened-species-and-extinction",
+    "title": "threatened species and extinction",
+    "keywords": "extinct|threaten|red list|IUCN|endanger|viabilit|persistence|rarity|rare|scarce"
+   },
+   {
+    "slug": "invasive-species",
+    "title": "invasive species and eradication",
+    "keywords": "invas|alien|weed|naturali|eradicat|exotic"
+   },
+   {
+    "slug": "habitat-vegetation-reserves",
+    "title": "habitat, vegetation, fire and reserves",
+    "keywords": "habitat|vegetation|plant|forest|reserve|landscape|fire|tree|grass|woodland"
+   },
+   {
+    "slug": "populations-monitoring-models",
+    "title": "populations, monitoring and models",
+    "keywords": "population|monitor|model|survey|detect|distribution|metapopulation|harvest"
+   },
+   {
+    "slug": "conservation-science-and-planning",
+    "title": "conservation science, priorities and planning",
+    "keywords": "conservation|priorit|planning|sustainab|horizon|toolbox|quantitative methods|problem-solving|environmental management|threat"
+   }
+  ]
+ }
+}

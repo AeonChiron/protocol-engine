@@ -32,13 +32,19 @@ clients/<slug>/
   log.md                diary, append-only
 ```
 
-## An expert pack (step D00c onward; layout rules: _shared/expert-packs.md)
+## An expert pack (layout rules: _shared/expert-packs.md; first built: library/mark-burgman/)
+Split by aspect of their work, then by part, so a question opens one small folder.
 ```
 library/<expert>/
-  CONTEXT.md            router: card first; concepts by index; qa by tool only
+  CONTEXT.md            router: card first; then aspect, part; qa by tool only
   card.md               always-load layer, links only
-  sources/              one note per source; raw/papers, raw/talks, raw/books (books private)
-  concepts/             one position per file, indexed; split by topic (topics come from their work)
+  works/
+    _index.md           aspects, with counts (generated from OpenAlex)
+    aspects.json        the sort rules (title keywords, then OpenAlex topic)
+    <aspect>/<part>/
+      _index.md         every work on this part (generated)
+      sources/          saved texts of the ones we read (raw text private)
+      concepts/         one view per file, quoted, built from those sources
   qa/                   searched shelf: pulled by the 100-pair tool, never read whole
   test/                 held-out answers (never loaded when answering) and results
 ```

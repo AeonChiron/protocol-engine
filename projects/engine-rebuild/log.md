@@ -68,3 +68,10 @@ No head-to-head with Cooke. Next: Burgman pack (H4) + hidden-answer test (H5) of
 ## [2026-12-19] failure | Folders could grow without a stated way to find things in them
 What went wrong: Seed asked for finer folders so every lookup is exact. `_tools/` (12 scripts), `_meta/`, `_meta/evals/` and `_templates/` had no router; the golden-test answers sat beside the questions with no "do not load" line.
 Cause: ICM's "each level keeps its own small catalog" was followed by hand, with no check. Fix: `_shared/folders.md` (split rules, three ways to find things), `_tools/check_folders.py` (run at session end), routers added, planned shapes in `projects/engine-rebuild/shapes.md`. break_tests 20/20.
+
+## [2026-12-19] failure | Splitting Burgman's works by a generic taxonomy made junk folders
+What went wrong: sorting his 369 works by OpenAlex subfield put 1-work folders like "paleontology" inside expert judgement.
+Cause: a split by someone else's labels, not by what a question asks. Fix: `catalog_works.py` splits each aspect into parts by meaning (title rules in `works/aspects.json`), warns when an aspect over 30 works has no parts, and removes stale generated parts. Pack shape updated in `projects/engine-rebuild/shapes.md`.
+
+## [2026-12-19] change | Transcripts now come the Lasso way
+Seed: use Lasso's interface for interviews. `_tools/fetch_transcript.py` copies Lasso's track choice and cleanup (Lasso.cs) and keeps [mm:ss] per paragraph for quote checks; audio with no captions falls back to speech-to-text.

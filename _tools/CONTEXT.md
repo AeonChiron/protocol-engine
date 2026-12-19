@@ -1,4 +1,4 @@
-# _tools - scripts (standard library only; run from the engine root with `python -I`)
+# _tools - scripts (run from the engine root with `python -I`; standard library only, except fetch_transcript.py, which needs yt-dlp, and faster-whisper for audio without captions)
 
 Open by name. Each script's own docstring holds its options.
 
@@ -14,6 +14,8 @@ Open by name. Each script's own docstring holds its options.
 | check nothing Seed said was edited away | `python -I _tools/locked.py` |
 | check nothing private would be pushed | `python -I _tools/privacy.py` |
 | check folder shape (routes, sizes) | `python -I _tools/check_folders.py` |
+| get a talk's transcript the Lasso way, with [mm:ss] | `python -I _tools/fetch_transcript.py LINK-or-AUDIO OUT.md` |
+| sort an expert's works into aspect and part folders | `python -I _tools/catalog_works.py library/<expert>` |
 | try to break the memory on a throwaway copy | `python -I _tools/break_tests.py` |
 
 `steps_lib.py` is shared code for the step scripts; nothing runs it directly.
