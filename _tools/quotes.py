@@ -7,7 +7,7 @@ Copy to _tools/ in a bundle built from sources and run from anywhere:
 ROOT defaults to the folder that holds _tools/. Standard library only.
 
 A quote is  "verbatim line" (key position)  where
-  key       names a file in sources/raw/ (its name without the extension, or a short name
+  key       names a file in any sources/raw/ under ROOT (its name without the extension, or a short name
             declared in _meta/sources.txt as  key = filename)
   position  a timestamp or range for transcripts (12:30, 1:02:15, 12:30-13:05), or a page or
             page range for documents (page 2, p2, pp 4-5)
@@ -76,7 +76,15 @@ def match_in_order(pieces, haystack):
 
 def load_sources(root):
     raw = root / "sources" / "raw"
-    files = {p.stem: p for p in sorted(raw.glob("*")) if p.is_file()} if raw.exists() else {}
+    # Packs keep sources inside their part folders (<aspect>/<part>/sources/raw/), so read every raw folder
+    # under ROOT; a key must still name exactly one file.
+    files = {}
+    for d in sorted(x for x in root.rglob("raw") if x.is_dir() and x.parent.name == "sources"):
+        for p in sorted(d.glob("*")):
+            if p.is_file():
+                if p.stem in files and files[p.stem] != p:
+                    problems.append(f"source key '{p.stem}' names two files: {files[p.stem]} and {p}")
+                files[p.stem] = p
     aliases = root / "_meta" / "sources.txt"
     if aliases.exists():
         for line in aliases.read_text(encoding="utf-8-sig").splitlines():

@@ -118,6 +118,11 @@ def t_oversized_file(r):
     (r / "_shared/huge.md").write_text("word " * 8000)
     return run(r, "_tools/check_folders.py")[0] != 0
 
+def t_source_key_twice(r):
+    for part in ("library/x/works/a/p1", "library/x/works/a/p2"):
+        d = r / part / "sources/raw"; d.mkdir(parents=True); (d / "same-2020.md").write_text("text")
+    return run(r, "_tools/quotes.py", "library/x")[0] != 0
+
 def t_session_load_small(r):
     n = sum(len((r / f).read_text()) for f in ["AGENTS.md", "projects/engine-rebuild/CONTEXT.md", "_shared/memory.md"])
     return n / 4 < 8000

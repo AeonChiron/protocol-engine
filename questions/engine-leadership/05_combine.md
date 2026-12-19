@@ -21,3 +21,6 @@ The Leader holds Seed's intent and runs this procedure. Each part keeps its sour
 The seat's decisions are: routing, the pick between rival advice, the weights, and when to hand a choice back to Seed. The person must own the best evidence on combining expert judgments by tested performance, and on running panels without bias. Holding Seed's intent stays with Seed and the profile file; the Leader serves it.
 
 Check: every requirement in 01_frame has an owner (R1 route, R2 procedure, R3 H0 done, R4 pack test before seat, R5 diversity rule 3, R6 judge is not a member, R7 one seat). Seed approves this design before names.
+
+## The seat's everyday jobs (its playbook list)
+Choose who answers · word the question · run the rounds · combine or choose · weigh members · hand a call to Seed. The current holder's steps: [Burgman's playbook](../../library/mark-burgman/playbook/CONTEXT.md). If the seat changes hands, this list stays and the steps are rebuilt from the new holder's work.

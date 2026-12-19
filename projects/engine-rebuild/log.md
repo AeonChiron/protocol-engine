@@ -78,3 +78,10 @@ Seed: use Lasso's interface for interviews. `_tools/fetch_transcript.py` copies 
 
 ## [2026-12-19] change | Seat playbooks and a fixed lookup order (Seed's idea)
 `_shared/expert-packs.md`: `playbook/` per seat (one file per everyday job, every step quoted), then concepts, Q&A pull, sources, then the next best option; log which step answered. Burgman's ecology works catalogued but not read for the Leader seat.
+
+## [2026-12-19] failure | Quotes inside a pack's part folders could not be checked
+What went wrong: `quotes.py` read only `<root>/sources/raw/`, but packs now keep sources inside `<aspect>/<part>/sources/raw/`.
+Cause: the tool assumed one flat source folder. Fix: it reads every `sources/raw/` under the root and fails if one key names two files; break test added (21/21).
+
+## [2026-12-19] win | Burgman's Leader playbook, first draft
+6 jobs (choose who answers, word the question, run the rounds, combine or choose, weigh members, hand to Seed), 34 quotes from 5 sources, all checked word for word. Gaps marked OPEN: advice in words (not numbers), and his book. Free full texts so far: 5 papers + the interview; archives block programs (CORE key asked of Seed).
