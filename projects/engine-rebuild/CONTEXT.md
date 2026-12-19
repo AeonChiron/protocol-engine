@@ -31,6 +31,10 @@ Owner: Seed · Big picture: [roadmap.md](roadmap.md) · Questions asked: [questi
 - [fact] Source material to migrate (project files, outside this repo): the old skill (path in AGENTS.md, client route) and the doc export `engine-icm-rebuild/grand-protocol-v1.1-export.md`, ~30k tokens (observed, as of 2026-12-18)
 - [fact] Only existing expert pack: `expert-library/naval-ravikant/` in the project files; Naval failed the hiring rating (observed, as of 2026-12-18)
 - [decision] Tests that need independence (cold walk, judging packs) use a separate fresh AI (said, as of 2026-12-18)
+- [preference] Really use borrowed systems from their real source text, never vague memory; reuse existing data and tools and their established way of searching before building (said, as of 2026-12-18)
+- [preference] When something fails, fix the underlying cause, not the single case; include clever tests that try to break the memory (said, as of 2026-12-18)
+- [decision] Order of work: check ICM use, then backtest memory, then start hiring and see how the process goes (said, as of 2026-12-18)
+- [preference] Outside reviews (e.g. Gemini's): take what helps, leave what doesn't, no pressure to add (said, as of 2026-12-19)
 
 ## Open
 - Merge /resolve into the method? ([proposal](../../_meta/proposals.md))

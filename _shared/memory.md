@@ -37,7 +37,13 @@ A record's `CONTEXT.md` holds a status line in frontmatter and a profile of at m
 3. Flip `done` on finished steps; run `python -I _tools/check_steps.py <record>`.
 4. Append one diary entry.
 5. Regenerate indexes: `python -I _tools/index.py questions projects`.
-6. Snapshot: run `python -I _tools/privacy.py` and `python -I _tools/audit.py`; both must pass. Then commit and push (git), message = the diary title. On the shared project mount add `-c safe.directory=*`.
+6. Snapshot: run `python -I _tools/privacy.py`, `python -I _tools/audit.py` and `python -I _tools/locked.py`; all must pass. Then commit and push (git), message = the diary title. On the shared project mount add `-c safe.directory=*`.
+
+## Locked lines
+A profile line that records what Seed said (`(said, as of ...)`) is never edited or deleted: it is superseded by a newer line and moved to History word for word. `python -I _tools/locked.py` fails if any such line from the last commit is missing; run it before every commit.
+
+## When to add machinery
+No database, vector search, graph or memory service until the golden test set (`_meta/evals/memory-golden.md`) shows plain files failing: a score drops or stale facts slip through. The fix is chosen with the method, and kept only if the scores improve.
 
 ## When files disagree
 Use the trust order in [schema](../_meta/schema.md).

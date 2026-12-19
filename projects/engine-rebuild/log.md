@@ -42,3 +42,6 @@ Fixed: done needs `evidence` (a file; a check file must say pass), enforced by `
 
 ## [2026-12-19] review | Steps gain an `evidence` field; A01-A06, B01 backfilled; A09 done
 Evidence files in `checks/`. Session end now runs privacy.py and audit.py before the push.
+
+## [2026-12-19] change | Took 4 ideas from Gemini's review, left 4
+Taken: blocker calls an early review (`_shared/breakdown.md` rule 6); Seed's said-lines locked by `_tools/locked.py`; no new machinery until golden scores demand it (`_shared/memory.md`); golden test of a fresh AI's answers (`_meta/evals/memory-golden.md`, 15 questions, answers kept apart). Left: its 4 stages (Seed's 6 steps stay), approval for every rule change (Seed: improvements apply at once), overwriting stale facts (Graphiti source: invalidate, keep history), its build steps 1-4 (done). break_tests 16/16.
