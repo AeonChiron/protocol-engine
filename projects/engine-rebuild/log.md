@@ -89,3 +89,6 @@ Cause: the tool assumed one flat source folder. Fix: it reads every `sources/raw
 ## [2026-12-19] failure | The corpus gate passed material we could not fetch
 What went wrong: Burgman passed gate 2 on his public corpus, but this cloud session could fetch only 5 of 43 free papers (archives block programs; the book is paywalled). Seed: "he clearly passed all the requirements to get all the files".
 Cause: the gate checked that material exists, not that our tools can get it. Fix: `_shared/hiring.md` rule 5 (count only fetched full texts; record N of M). Missing papers: 12 PDFs listed for Seed's PC.
+
+## [2026-12-20] change | TreeHouse now loads its shared client rules from the engine (Seed chose this)
+The app's seven rule blocks (voice, executive function, kit, vetting, hiring rubric, bottleneck gate, one owner per job) moved word for word into `_shared/client/`, marked draft. TreeHouse fetches them from `main` at start and falls back to its built-in copy. Each step's own instructions are still in the app's `app.js` until C06-C12. C02, C04, C05 stay open: the drafts still need the review those steps name.

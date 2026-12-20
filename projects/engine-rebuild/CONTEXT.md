@@ -2,7 +2,7 @@
 type: project
 status: active
 description: Rebuild the whole protocol engine on ICM files and folders, using the method on itself
-updated: 2026-12-18
+updated: 2026-12-20
 ---
 
 # Engine rebuild
@@ -44,3 +44,4 @@ Owner: Seed · Big picture: [roadmap.md](roadmap.md) · Questions asked: [questi
 
 ## History
 - [fact] Repo github.com/AeonChiron/protocol-engine exists and was pushed, but is PUBLIC; Seed to switch it to private (observed, as of 2026-12-18; superseded 2026-12-19)
+- [decision] TreeHouse switches to this engine now: the app's client rules are ported into `_shared/client/` as drafts and the app loads them live from `main`; the step instructions follow with C06-C12 (said, as of 2026-12-20)

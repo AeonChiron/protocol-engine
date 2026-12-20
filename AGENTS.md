@@ -20,7 +20,7 @@ One question drives everything here: **what is the best way to do this?** The en
 
 | If | Go to | Stop at |
 |---|---|---|
-| a person brings their own goal (a plan, habit, skill, exam) | client steps are not built here yet (project step s10); use `grand-protocol-runtime/protocol-engine/SKILL.md` in the project files, outside this repo, and do not edit it | |
+| a person brings their own goal (a plan, habit, skill, exam) | the shared client rules are in [_shared/client/](_shared/client/CONTEXT.md) (drafts, loaded live by TreeHouse); the step instructions are not built here yet (steps C06-C12), so for those use `grand-protocol-runtime/protocol-engine/SKILL.md` in the project files, outside this repo, and do not edit it | |
 | asked "what's the best way to X" about a method, tool or design | [method/CONTEXT.md](method/CONTEXT.md), then copy `_templates/question/` into `questions/<slug>/` | the step's check |
 | which work is open | [projects/_index.md](projects/_index.md) | |
 | continuing ongoing work | that record's `CONTEXT.md` in `projects/`, then `python -I _tools/next.py projects/<slug>` | the next ready step |
