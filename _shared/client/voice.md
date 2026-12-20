@@ -6,7 +6,7 @@ updated: 2026-12-20
 ---
 # How the client is spoken to
 
-Used by: TreeHouse, every AI call that names `VOICE`. Step C02 in [the rebuild](../../projects/engine-rebuild/steps.json) replaces this draft after review.
+Loaded by each stage contract that lists it. Step C02 in [the rebuild](../../projects/engine-rebuild/steps.json) replaces this draft after review.
 Label: SOURCE, ported word for word from the TreeHouse app (`app.js`, commit 88af304, 2026-12-17). Not yet re-checked with the method.
 
 ## Rule

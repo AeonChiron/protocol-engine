@@ -6,7 +6,7 @@ updated: 2026-12-20
 ---
 # Executive-function and planning design rules
 
-Used by: TreeHouse, every AI call that names `EF`. Step C04 in [the rebuild](../../projects/engine-rebuild/steps.json) replaces this draft after review.
+Loaded by each stage contract that lists it. Step C04 in [the rebuild](../../projects/engine-rebuild/steps.json) replaces this draft after review.
 Label: SOURCE, ported word for word from the TreeHouse app (`app.js`, commit 88af304, 2026-12-17). Not yet re-checked with the method.
 
 ## Rule
