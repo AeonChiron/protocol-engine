@@ -10,7 +10,8 @@ One question drives everything here: **what is the best way to do this?** The en
 | `method/` | the "best way" method: how to answer one question well |
 | `questions/` | one record per question answered with the method (status line in each) |
 | `projects/` | one record per piece of ongoing work: status, ready steps, diary |
-| `_shared/` | rules every run follows: memory, expert packs |
+| `_shared/` | rules every run follows: memory, expert packs, client rules |
+| `stages/` | the client pipeline: one contract per stage, interview to run |
 | `_meta/` | schema (file types, labels, trust order) and proposed rule changes |
 | `library/`, `clients/`, `personal/` | expert packs, client records, Seed's private councils (created on first use) |
 | `_templates/` | blank starters: new work is a copy, never a blank page |
@@ -20,7 +21,7 @@ One question drives everything here: **what is the best way to do this?** The en
 
 | If | Go to | Stop at |
 |---|---|---|
-| a person brings their own goal (a plan, habit, skill, exam) | client steps are not built here yet (project step s10); use `grand-protocol-runtime/protocol-engine/SKILL.md` in the project files, outside this repo, and do not edit it | |
+| a person brings their own goal (a plan, habit, skill, exam) | [stages/CONTEXT.md](stages/CONTEXT.md), then that stage's contract (prompts are drafts until C06-C12) | the stage's check |
 | asked "what's the best way to X" about a method, tool or design | [method/CONTEXT.md](method/CONTEXT.md), then copy `_templates/question/` into `questions/<slug>/` | the step's check |
 | which work is open | [projects/_index.md](projects/_index.md) | |
 | continuing ongoing work | that record's `CONTEXT.md` in `projects/`, then `python -I _tools/next.py projects/<slug>` | the next ready step |

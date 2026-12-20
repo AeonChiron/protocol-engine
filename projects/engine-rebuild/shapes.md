@@ -25,9 +25,9 @@ clients/<slug>/
   CONTEXT.md            status + profile (dated facts; slow)
   interview/            answers, one file per sub-step
   bottleneck.md
-  council/              who was picked for this client, and why
-  options/              the big-picture options and the one chosen
-  plan/                 one file per phase (changes weekly)
+  council.md            who was picked for this client, and why (a folder once it grows)
+  options.md            the big-picture options and the one chosen
+  plan.md               the plan (one file per phase once it grows)
   calendar/             steps.json + the calendar view (changes daily)
   log.md                diary, append-only
 ```
